@@ -220,7 +220,7 @@ function parClick(el){
 /* ---------- resultado ---------- */
 function parRank(errors){
   if (errors === 0) return ["🏆", "¡Perfecto, sin fallos!"];
-  if (errors <= 2)  return ["🎓", "Muy bien"];
+  if (errors <= 2)  return ["🎓", "Oso ondo"];
   if (errors <= 5)  return ["🌱", "Bien, a seguir"];
   return ["📚", "Hiztegia errepasatzeko garaia"];
 }

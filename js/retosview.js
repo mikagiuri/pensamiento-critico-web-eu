@@ -3,7 +3,7 @@
    Reutiliza las preguntas de los cuestionarios y añade temporizador, puntos por
    velocidad, racha (multiplicador) y pantalla final con rango y mejor marca. */
 
-const RETO_SUBJ = { fil: "Filosofia 1.", hf: "Filosofiaren Historia", ipc: "Pentsamendu kritikoa", mat: "Matemáticas I", bio: "Biología" };   // (01-11) mat y bio: Refuerzos
+const RETO_SUBJ = { fil: "Filosofia 1.", hf: "Filosofiaren Historia", ipc: "Pentsamendu kritikoa", mat: "Matemáticas I", bio: "Biología", psi: "Psikologia" };   // (01-11) mat y bio: Refuerzos
 const RETO_TIME = 15;          // segundos por pregunta (valor por defecto)
 const RETO_TIMES = [10, 15, 20, 30, 45];   // opciones de tiempo que el jugador puede elegir antes de empezar
 const RETO_QUICK = 10;         // nº de preguntas del «reto rápido»
@@ -26,7 +26,7 @@ function renderRetoStart(){
   const box = retoBox(); if (!box) return;
   if (reto.t){ clearInterval(reto.t); reto.t = null; }
   const present = retoSubjectsPresent();
-  if (!present.length){ box.innerHTML = '<p class="retos-lead">Todavía no hay cuestionarios para jugar.</p>'; return; }
+  if (!present.length){ box.innerHTML = '<p class="retos-lead">Oraindik ez dago jolasteko galdetegirik.</p>'; return; }
   if (!present.includes(reto.subject)) reto.subject = present[0];
   // tiempo por pregunta: opcional, recordado entre partidas; si el guardado no es válido, el por defecto
   const savedTime = store.get("aula-retos-time", RETO_TIME);
@@ -47,10 +47,10 @@ function renderRetoStart(){
       '<div class="retos-pick"><span class="flabel">Ikasgaia</span>' + picks + '</div>' +
       '<div class="retos-pick"><span class="flabel">' + RETO_TLABEL + '</span>' + timePicks + '</div>' +
       '<div class="retos-modes">' +
-        '<button class="retos-quick" id="retoQuick"><span><b>Reto rápido</b>' +
+        '<button class="retos-quick" id="retoQuick"><span><b>Erronka azkarra</b>' +
           '<span>' + Math.min(RETO_QUICK, nQ) + ' galdera ausaz · ' + reto.time + ' s bakoitzak</span></span>' +
           '<span class="go">▶</span></button>' +
-        (list ? '<div><span class="flabel" style="font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">O elige un cuestionario</span>' +
+        (list ? '<div><span class="flabel" style="font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">Edo aukeratu galdetegi bat</span>' +
           '<div class="retos-list">' + list + '</div></div>' : '') +
       '</div>' +
     '</div>';
@@ -60,7 +60,7 @@ function renderRetoStart(){
   const quick = document.getElementById("retoQuick");
   if (quick) quick.addEventListener("click", () => {
     const all = retoQuizzesOf(reto.subject).flatMap(([, q]) => q.items.map(it => ({ it, from: q.name })));
-    retoStart(retoShuffle(all).slice(0, RETO_QUICK), "Reto rápido · " + RETO_SUBJ[reto.subject]);
+    retoStart(retoShuffle(all).slice(0, RETO_QUICK), "Erronka azkarra · " + RETO_SUBJ[reto.subject]);
   });
   box.querySelectorAll("[data-rquiz]").forEach(b => b.addEventListener("click", () => {
     const q = QUIZZES[b.dataset.rquiz];
@@ -86,9 +86,9 @@ function renderRetoQuestion(){
   box.innerHTML =
     '<div class="retos-wrap">' +
       '<div class="retos-hud">' +
-        '<span class="retos-count">Pregunta ' + (reto.idx + 1) + ' / ' + n + '</span>' +
+        '<span class="retos-count">' + (reto.idx + 1) + '. galdera / ' + n + '</span>' +
         '<span class="retos-streak">' + (reto.streak > 0 ? '🔥 ×' + mult.toFixed(2).replace(/\.00$/, "") : '') + '</span>' +
-        '<span class="retos-score">' + reto.score + ' pts</span>' +
+        '<span class="retos-score">' + reto.score + ' puntu</span>' +
       '</div>' +
       '<div class="retos-timer" id="retoTimer"><i style="width:100%"></i></div>' +
       '<div class="retos-progress"><i style="width:' + Math.round(reto.idx / n * 100) + '%"></i></div>' +
@@ -147,9 +147,9 @@ function retoAnswer(i){
     const bc = byOrig(it.a); if (bc){ bc.classList.remove("dim"); bc.classList.add("correct"); }
     if (card) card.classList.add("shake");
   }
-  const sc = document.querySelector(".retos-score"); if (sc) sc.textContent = reto.score + " pts";
+  const sc = document.querySelector(".retos-score"); if (sc) sc.textContent = reto.score + " puntu";
   const fb = document.getElementById("retoFb");
-  const head = ok ? '<b class="retos-gain">+' + gain + ' pts.</b> ' : (i < 0 ? '<b>Denbora agortu da!</b> ' : '<b>' + RETO_TXT.correctaEs + ' ' + "ABCD"[reto.optOrder.indexOf(it.a)] + '.</b> ');
+  const head = ok ? '<b class="retos-gain">+' + gain + ' puntu.</b> ' : (i < 0 ? '<b>Denbora agortu da!</b> ' : '<b>' + RETO_TXT.correctaEs + ' ' + "ABCD"[reto.optOrder.indexOf(it.a)] + '.</b> ');
   fb.innerHTML = head + it.fb;
   fb.classList.add("show");
   document.getElementById("retoNext").hidden = false;
@@ -164,10 +164,10 @@ function retoNext(){
 /* ---------- resultado ---------- */
 function retoRank(pct){
   if (pct >= 100) return ["🏆", "Filosofoa!"];
-  if (pct >= 80)  return ["🎓", "Muy bien"];
-  if (pct >= 60)  return ["🌱", "Vas por buen camino"];
-  if (pct >= 40)  return ["💪", "A seguir repasando"];
-  return ["📚", "Toca darle una vuelta"];
+  if (pct >= 80)  return ["🎓", "Oso ondo"];
+  if (pct >= 60)  return ["🌱", "Bide onetik zoaz"];
+  if (pct >= 40)  return ["💪", "Jarraitu errepasatzen"];
+  return ["📚", "Beste buelta bat eman behar zaio"];
 }
 
 function renderRetoResult(){
@@ -184,17 +184,17 @@ function renderRetoResult(){
       '<div class="retos-badge">' + emoji + '</div>' +
       '<div class="retos-rank">' + rank + '</div>' +
       '<div class="retos-final">' + reto.score + '</div>' +
-      '<p class="retos-stats">' + reto.correct + ' / ' + n + ' aciertos (' + pct + '%) · ' +
-        (record ? '¡nueva mejor marca! 🎉' : 'mejor marca: ' + Math.max(prev, reto.score) + ' pts') + '</p>' +
+      '<p class="retos-stats">' + reto.correct + ' / ' + n + ' asmatuta (%' + pct + ') · ' +
+        (record ? 'marka berria! 🎉' : 'markarik onena: ' + Math.max(prev, reto.score) + ' puntu') + '</p>' +
       '<div class="retos-actions">' +
         '<button class="btn2 primary" id="retoAgain">Errepikatu</button>' +
         (reto.wrong && reto.wrong.length ? '<button class="btn2" id="retoReview">' + RETO_TXT.repasar + ' (' + reto.wrong.length + ')</button>' : '') +
-        '<button class="btn2" id="retoHome">Otro reto</button>' +
+        '<button class="btn2" id="retoHome">Beste erronka bat</button>' +
       '</div>' +
     '</div></div>';
   document.getElementById("retoAgain").addEventListener("click", () => retoStart(retoShuffle(reto.pool), reto.title));
   const rev = document.getElementById("retoReview");
-  if (rev) rev.addEventListener("click", () => { const w = reto.wrong.slice(); retoStart(retoShuffle(w), "Repaso · " + reto.title); });
+  if (rev) rev.addEventListener("click", () => { const w = reto.wrong.slice(); retoStart(retoShuffle(w), "Errepasoa · " + reto.title); });
   document.getElementById("retoHome").addEventListener("click", renderRetoStart);
 }
 

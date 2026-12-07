@@ -6,12 +6,12 @@ let theorySubject = "all";
 let theoryBlock = "all";
 let theoryShowAnexos = false;   /* (12-10, rediseño) las exploraciones salen ocultas por defecto */
 
-const THEORY_SUBJECTS = { fil: "Filosofia 1.", hf: "Filosofiaren Historia", ipc: "Pentsamendu kritikoa", fil4: "Filosofía 4.º ESO", mat: "Matemáticas I", bio: "Biología" };   // (01-11) mat y bio: Refuerzos   // (25-10) fil4: solo web local
+const THEORY_SUBJECTS = { fil: "Filosofia 1.", hf: "Filosofiaren Historia", ipc: "Pentsamendu kritikoa", fil4: "Filosofía 4.º ESO", mat: "Matemáticas I", bio: "Biología", psi: "Psikologia 2." };   // (05-12) psi: Psicología, solo web local   // (01-11) mat y bio: Refuerzos   // (25-10) fil4: solo web local
 const THEORY_EPOCAS = { ant: "Antzinakoa", med: "Erdi Arokoa", mod: "Modernoa", ilu: "Ilustrazioa", con: "Garaikidea" };
 
 function renderTheoryFilter(){
   const box = document.getElementById("theoryfilter");
-  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["fil4", "mat", "bio"].filter(s => Object.values(THEORY).some(t => t && t.subject === s))).map(s =>   /* (25-10) fil4 (4.º ESO) solo existe en la web local; (01-11) mat y bio, en la maestra y en Refuerzos */
+  const subjBtns = ["all", "fil", "hf", "ipc"].concat(["psi", "fil4", "mat", "bio"].filter(s => Object.values(THEORY).some(t => t && t.subject === s))).map(s =>   /* (25-10) fil4 (4.º ESO) solo existe en la web local; (01-11) mat y bio, en la maestra y en Refuerzos */
     '<button class="fbtn" data-subj="' + s + '" aria-pressed="' + (s === theorySubject) + '">' +
     (s === "all" ? "Guztiak" : THEORY_SUBJECTS[s]) + '</button>'
   ).join("");
