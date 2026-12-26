@@ -106,7 +106,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-publicidad": {
   "subject": "ipc",
@@ -204,7 +204,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-argumentar": {
   "subject": "ipc",
@@ -289,7 +289,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-consumo": {
   "subject": "ipc",
@@ -381,7 +381,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-pensar": {
   "subject": "ipc",
@@ -469,7 +469,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-tecnologia": {
   "subject": "ipc",
@@ -567,7 +567,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-medios": {
   "subject": "ipc",
@@ -652,7 +652,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-sesgos": {
   "subject": "ipc",
@@ -740,7 +740,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-dialogo": {
   "subject": "ipc",
@@ -830,7 +830,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-genero": {
   "subject": "ipc",
@@ -931,7 +931,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2 · S. Federiciren «Caliban eta sorgina» liburutik abiatuta"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2 · S. Federiciren «Caliban eta sorgina» liburutik abiatuta"
  },
  "ipc-fastfashion": {
   "subject": "ipc",
@@ -1037,7 +1037,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  },
  "ipc-emociones": {
   "subject": "ipc",
@@ -1126,6 +1126,6 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "FILOSOFIA GELA · MARTÍN DE BERTENDONA BHI · Pentsamendu kritikoa DBH 2"
+  "foot": "FILOSOFIA GELA · Pentsamendu kritikoa DBH 2"
  }
 };

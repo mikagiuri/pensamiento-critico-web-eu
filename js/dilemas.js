@@ -208,12 +208,12 @@ const DILEMAS = [
   "a": "Hitza bete eta ezer ez esan.",
   "b": "Heldu bati kontatzea (bere familiari, tutoreari) bere laguna haserretzen bada ere.",
   "otra": "Lehenengo bere lagunarekin hitz egitea, beldur dela esatea eta epe bat ematea uzteko edo berak kontatzeko.",
-  "enjuego": "Leialtasuna eta promesak, erantzukizunaren eta bestearen zaintzaren aurrean. Zer da lagun ona izatea?",
+  "enjuego": "Leialtasuna eta promesak, bestearen zaintzaren aurrean. Zer da lagun ona izatea? Norbait arriskuan dagoenean, konfiantzazko heldu bati kontatzea ez da traizioa: zaintzea da.",
   "preguntas": [
    "Promesa guztiak bete behar al dira? Ba al dago inoiz egin behar ez genituzkeen promesarik?",
    "Neskak kontatzen badu eta bere lagunak berarekin hitz egiteari uzten badio, zerbait txarra egin al du?"
   ],
-  "ysi": "Eta sekretua teilatua ez balitz, interneteko ezezagun batek, adin nagusikoak, bere lagunari argazkiak eskatuko balizkio eta inori ez kontatzeko esango balio? Aldatzen al da premia? Aldatzen al da erantzuna?"
+  "ysi": "Eta neskak bakarrik kontatzera ausartzen ez bada? Norekin joan liteke, eta nola esango luke, bere lagunak traiziotzat har ez dezan?"
  },
  {
   "grupo": "dia",
