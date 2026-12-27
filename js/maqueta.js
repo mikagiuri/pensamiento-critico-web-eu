@@ -1005,6 +1005,16 @@ const MAQUETA = {
   "id": "B-MED-VIAS-01",
   "pie": "Kronogramak bost bideak eta haien aurrekariak biltzen ditu, argudio tomisten a posteriori izaera zehaztuz."
  },
+ "hf-fe-razon-256": {
+  "tipo": "esquema",
+  "id": "B2-REL-02",
+  "pie": "Ezagutzaren lau urratsak, gauza partikularretik kontzeptura eta itzulera."
+ },
+ "hf-fe-razon-57": {
+  "tipo": "esquema",
+  "id": "B2-REL-01",
+  "pie": "Fedea eta arrazoia, Jainkoa, gizakia, ezagutza eta legea: Tomasen pentsamendua eskema bakar batean."
+ },
  "hf-fe-razon-62": {
   "tipo": "img",
   "src": "media/galeria/avicena_medikuenprintzea.jpg",
