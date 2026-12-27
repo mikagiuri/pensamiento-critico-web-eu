@@ -693,7 +693,7 @@
   }
   /* (24-10) ampliación de 1.º (actividades_74): enlaces del final del tema a sus apartados nuevos */
   var AMPLIACION_FIL = {
-    "fil-t2": [["#teoria/fil-t2/4", "Emozioak: balioesten duen gorputza"], ["#teoria/fil-t2/3", "Jarreretatik politiketara: elkarbizitzaren bost eredu"]],
+    "fil-t2": [["#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas", "Emozioak: balioesten duen gorputza"], ["#teoria/fil-t2/cultura-identidad-y-diversidad", "Jarreretatik politiketara: elkarbizitzaren bost eredu"]],
     "fil-t3": [["#teoria/fil-t3/1", "Fida gaitezke hautematen eta gogoratzen dugunaz?"], ["#teoria/fil-t3/5", "Egia-ostea, sakonago"], ["#teoria/fil-t3/7", "Nork egin ahal izan du zientzia: data jakineko oztopoak"], ["#teoria/fil-t3/7", "Matilda efektua"]],
     "fil-metafisica": [["#teoria/fil-metafisica/5", "Adimen artifiziala, filosofiaren aztergai"]],
     "fil-t4": [["#teoria/fil-t4/12", "Zergatik arrazoitzen dugu gaizki: alborapen kognitiboak"]],
