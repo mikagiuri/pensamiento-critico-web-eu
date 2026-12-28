@@ -88,47 +88,47 @@ const MAQUETA = {
   "alt": "Rafaelen fresko-lana: Platon eta Aristoteles erdian",
   "pie": "Atenasko Eskola (Rafael): Platonek gora seinalatzen du, eta Aristotelesek, lurrera."
  },
- "fil-t2-3": {
+ "fil-t2-ampliacion-3": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_gauguin.jpg",
   "t": "Nondik gatoz? Zer gara? Nora goaz? (Gauguin)",
   "alt": "Gauguinen koadro handi bat, pertsonaia gizatiarrekin paisaia tropikal batean, eta hiru galderen izenburua ezkerreko goiko izkinan margotuta",
   "pie": "Gauguinek 1897an margotu zituen atal honek irekitzen dituen galdera berberak: zer garen, nondik gatozen eta nora goazen."
  },
- "fil-t2-76": {
+ "fil-t2-ampliacion-76": {
   "tipo": "img",
   "src": "media/ilustraciones/fil_darwin_caricatura.jpg",
   "t": "Darwinen karikatura (1871)",
   "alt": "Karikatura viktoriarra, Darwin tximino gorputzarekin irudikatuta, bere eboluzio-teoriara egindako aipamena",
   "pie": "Karikaturak Darwinek hautespen naturala gizakiari aplikatzean piztu zuen eztabaida erakusten du, paragrafo honetan deskribatzen den bakterio-erresistentzia azaltzen duen mekanismo berberarekin."
  },
- "fil-t2-11": {
+ "fil-t2-ampliacion-11": {
   "tipo": "esquema",
   "id": "FIL-T2-01",
   "pie": "Eskemak hominizazioaren (biologia) eta humanizazioaren (kultura) arteko bereizketa laburbiltzen du, paragrafo honek aurkezten duena."
  },
- "fil-t2-18": {
+ "fil-t2-ampliacion-18": {
   "tipo": "img",
   "src": "media/ilustraciones/altamira_bison.jpg",
   "t": "Altamirako bisontea",
   "alt": "Altamirako kobazuloko bisonte paleolitikoaren haitzulo-pintura, kolore okre eta beltzez harkaitzaren gainean",
   "pie": "Altamirako bisontea objektu bihurtutako kultura ez-materialaren adibidea da: sinesmena, sinboloa eta teknika harkaitz-horma batean bilduta."
  },
- "fil-t2-22": {
+ "fil-t2-ampliacion-22": {
   "tipo": "img",
   "src": "media/retratos/museo/beauvoir.jpg",
   "t": "Simone de Beauvoir",
   "alt": "Simone de Beauvoiren marrazkia",
   "pie": "Beauvoirrek bere lanarekin erakutsi zuen gizon eta emakumeengan «naturala» dena neurri handi batean ikasitako kultura dela, etnozentrismo eta erlatibismoari buruzko eztabaidaren oinarrian dagoena."
  },
- "fil-t2-29": {
+ "fil-t2-ampliacion-29": {
   "tipo": "img",
   "src": "media/retratos/museo/platon.jpg",
   "t": "Platon",
   "alt": "Platonen marmolezko bustoa, bizarduna eta adierazpen lasaikoa",
   "pie": "Platon dualismoaren lehen defendatzaile handia da: gorputz material batean preso dagoen arima hilezkorra, paragrafo honen ideia nagusia."
  },
- "fil-t2-32": {
+ "fil-t2-ampliacion-32": {
   "tipo": "esquema",
   "id": "FIL-T2-02",
   "pie": "Eskemak adimen-gorputz eztabaidako jarrerak ordenatzen ditu —dualismoa, identitate-teoria, funtzionalismoa— paragrafo honek laburbiltzen dituenak."
@@ -140,14 +140,14 @@ const MAQUETA = {
   "alt": "Karl Marxen argazkia eserita, bizarduna eta traje ilunarekin, John Jabez Edwin Mayallek 1875ean aterata",
   "pie": "Marx da paragrafo honetan gizakiaren ikusmolde garaikideei buruz aipatzen den lehen egilea: lana, arroztasuna eta izaki soziala."
  },
- "fil-t2-50": {
+ "fil-t2-ampliacion-50": {
   "tipo": "img",
   "src": "media/retratos/museo/kant.jpg",
   "t": "Immanuel Kant",
   "alt": "Immanuel Kanten erretratua Johann Gottlieb Beckerrek margotua, peluka zuriarekin eta garaiko jantziekin",
   "pie": "Kantek pertsonaren kontzeptua formulatu zuen beti helburu gisa eta inoiz ez bide gisa, paragrafo honek definitzen duena hain zuzen."
  },
- "fil-t2-67": {
+ "fil-t2-ampliacion-67": {
   "tipo": "img",
   "src": "media/retratos/museo2/camus.jpg",
   "t": "Albert Camus",
