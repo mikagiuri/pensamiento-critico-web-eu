@@ -1,66 +1,11 @@
 // Generado por web_i18n/i18n_rebuild.js (eu) a partir de web/js/data.js. No editar a mano: editar la memoria tm/eu.json y regenerar.
-const WEEK = [
- [
-  "8:00",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "8:55",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "9:50",
-  "",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "P. kritikoa · S2"
-  ]
- ],
- [
-  "11:15",
-  "",
-  "",
-  "",
-  [
-   "ipc",
-   "P. kritikoa · S1"
-  ],
-  ""
- ],
- [
-  "12:10",
-  "",
-  "",
-  "",
-  "",
-  ""
- ],
- [
-  "13:05",
-  "",
-  "",
-  "",
-  "",
-  ""
- ]
-];
+const WEEK = [];
 const SUBJECTS = {
  "ipc": {
   "name": "Pentsamendu kritikoa",
-  "kick": "DBH 2 · Ikasturte-hasiera",
+  "kick": "DBH 2",
   "color": "var(--ipc)",
-  "intro": "Ikasturteko kontzeptuak oinarritzea (iritzia, galdera eta galdera motak, argudiaketa, eztabaida, elkarrizketa, kritika, irizpidea, autonomia, gatazka, negoziazioa) eta hasierako aurrebaluazioa egitea.",
+  "intro": "Ikasi arrazoiak ematen, tranpak antzematen eta zure kabuz pentsatzen: galderak, iritziak, argudioak, eztabaida, elkarrizketa, irizpidea, autonomia, gatazka eta negoziazioa.",
   "mats": [],
   "tools": [
    [

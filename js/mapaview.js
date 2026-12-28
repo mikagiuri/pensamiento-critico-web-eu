@@ -12,15 +12,11 @@ const MAPA_TXT = {
 };
 const MAPA_SUBJ = { fil: "Filosofia, Batxilergoko 1. maila", hf: "Filosofiaren Historia, Batxilergoko 2. maila", ipc: "Pentsamendu kritikoa, DBH 2" };
 const MAPA_DESC = {
-  inicio: "Tailerraren azala, hiru ikasgaiekin eta ordutegiarekin.",
   fil: "Ikasgaiaren fitxa: gaiak, baliabideak eta nola ikasi.",
   hf: "Ikasgaiaren fitxa: gaiak, baliabideak eta nola ikasi.",
   ipc: "Ikasgaiaren fitxa: unitateak, baliabideak eta nola ikasi.",
-  sesiones: "Klaseko saio bakoitzean egiten dena.",
-  calendario: "Ikasturteko datak, ebaluazioak eta azterketak.",
-  tiempo: "Gai bakoitzaren denbora-banaketa.",
   teoria: "Gai bakoitzeko apunteak, haratago joateko esplorazioekin.",
-  clases: "Pentsamendu kritikoa ikastaroa, saioz saio.",
+  clases: "Pentsamendu kritikoko saioak, gaika bilduta.",
   materiales: "Deskargatzeko fitxak, jarduerak eta dokumentuak.",
   cuentos: "Pentsatzeko ipuinak, beren galderekin.",
   tarjetas: "Errepasatzeko txartelak: galdera aurrean, erantzuna atzean.",
@@ -61,7 +57,6 @@ const MAPA_DESC = {
   logica_pca: "Eztabaidako tranpak, haiek ezagutzeko.",
   unidad: "Unitate bateko galdera guztiak, batera.",
   rubricas: "Lanak eta azterketak nola zuzentzen diren.",
-  evidencias: "Iazko ikasturteko ikaskuntza-ebidentziak.",
   recursos: "Kanpoko estekak eta tresnak.",
   prepara_PAU: "Nolakoa den unibertsitatera sartzeko proba.",
   comentario: "Nola egiten den testu-iruzkina, ebatzitako adibideekin.",

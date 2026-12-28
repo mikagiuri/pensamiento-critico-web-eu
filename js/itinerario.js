@@ -27,7 +27,7 @@
     nTarjetas: "{n} txartel", nPreguntas: "{n} galdera", anterior: "Aurreko gaia", siguienteTema: "Hurrengo gaia", anexos: "Esplorazioak", epoca: "Aroa", epocaDe: "Aroa: {e}", volverTema: "Itzuli gaira",
     blEstudiar: "Ikasi", blPau: "USaP prestatu", blPensar: "Pentsatu eta idatzi", blAmpliar: "Zabaldu", pauBadge: "USaPeko irakurgaia",
     cronogramas: "Kronogramak", disertaciones: "Disertazioak", comparativas: "Konparatiboak", polemicas: "Polemikak", comunidades: "Komunitateak",
-    puenteFil: "2. Batxilergoan berriro ikusiko duzu", puenteHf: "1. Batxilergoan ikusi zenuen jada", hfSig: "FH",
+    puenteFil: "2. Batxilergoko Filosofiaren Historian", puenteHf: "1. Batxilergoko Filosofian", hfSig: "FH",
     otraWebHf: "(2. Batxilergoko webgunean)", otraWebFil: "(1. Batxilergoko webgunean)",   // (02-11, P-118) enlaces que salen a la otra web
     antes: "Hasi aurretik: {n} termino",   // (02-11, P-107)
     perseguidos: "Jazarriak", duelo: "Arrazoien dueloa", juegos: "Jokoak", logica: "Logikaren txokoa", masFondo: "Gai honetan sakonago",
@@ -160,7 +160,7 @@
   function unidadesDe(tema){
     var C = G("CURSO"); if (!coll("CLASES_IDX") || !Array.isArray(C) || !view("clases")) return [];
     return C.filter(function(u){ return CLASES_TEMA[u.unidad] === tema && u.sesiones && u.sesiones.length; })
-      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: t("unidad", { n: u.unidad }) + " · " + strip(String(u.titulo).replace(/\*\*/g, "")) }; });
+      .map(function(u){ return { go: "clases", arg: sid(u.sesiones[0].n), label: strip(String(u.titulo).replace(/\*\*/g, "")) }; });   /* sin número de unidad: el alumnado no los ve (orden del 05-12) y «Clases» va por temas */
   }
   function items(go_, subject, tema){ return keysOf(go_, subject, tema).map(function(k){ return { go: go_, arg: k, label: labelOf(go_, k), size: sizeOf(go_, k) }; }); }
   function dilemasDe(teoriaKeys){
@@ -371,262 +371,262 @@
   /* (25-10) remapeo de los puentes sobre la teoría nueva de 1.º (los 94 de la opción A, aprobada por el profesor): borrador de Ollama revisable; textos en ui/<lang>.json. Ver 1_vivo/encargos/puentes_remapeo_2026-10-25 */
   var PUENTES = {
     "fil-t1": [
-      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"1. Batxilergoan ikusi duzu filosofia galdera orokorrak egiten dituen jakintza mota bat dela."},
-      {"k":"hf-mito","n":3,"tit":"Filosofiaren sorrera: mitotik logosera","txt":"1. Batxilergoan ikusi duzu filosofia mitotik logosera egindako urrats gisa sortzen dela."},
-      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"1. Batxilergoan ikusi duzu lehen filosofoek naturaren azalpen arrazionalak bilatu zituztela."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan ikusi duzu jakintza mota desberdinak daudela eta ez direla guztiak berdin balioztatzen."},
-      {"k":"hf-metodos","n":2,"tit":"Filosofiaren metodoak","txt":"1. Batxilergoan ikusi duzu jakintza filosofikoa arrazionala, kritikoa eta argumentatua dela."},
-      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"1. Batxilergoan ikusi duzu filosofiak dogmatismoa baztertzen duela eta sinesmenak aztertzen dituela."},
-      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"1. Batxilergoan ikusi duzu filosofia adarretan banatzen dela bere galderen arabera."},
-      {"k":"hf-metafisica","n":15,"tit":"Eztabaida metafisiko modernoa: dualismoa eta materialismoa","txt":"1. Batxilergoan ikusi duzu metafisikak errealitatea eta izatea aztertzen dituela."},
-      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"1. Batxilergoan ikusi duzu etika filosofiaren adar praktiko bat dela."},
-      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"1. Batxilergoan ikusi duzu filosofiak zientziarekin elkarrizketatzen duela eta haren oinarriez arduratzen dela."},
-      {"k":"hf-modernidad","n":13,"tit":"Modernitatearen jaiotza: Errenazimentua, protestantismoa eta iraultza zientifikoa","txt":"1. Batxilergoan ikusi duzu zientziak egiaztatu daitezkeen arloak aztertzen dituela eta filosofiak oinarriei buruz galdetzen duela."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan ikusi duzu filosofiak funtzio kritikoak, orientatzaileak eta analitikoak betetzen dituela."}
+      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"Filosofia galdera orokorrak egiten dituen jakintza mota bat da."},
+      {"k":"hf-mito","n":3,"tit":"Filosofiaren sorrera: mitotik logosera","txt":"Filosofia mitotik logosera egindako urrats gisa sortzen da."},
+      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"Lehen filosofoek naturaren azalpen arrazionalak bilatu zituzten."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Jakintza mota desberdinak daude, eta denek ez dute balio bera."},
+      {"k":"hf-metodos","n":2,"tit":"Filosofiaren metodoak","txt":"Jakintza filosofikoa arrazionala, kritikoa eta argudiatua da."},
+      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"Filosofiak dogmatismoa baztertzen du eta sinesmenak aztertzen ditu."},
+      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"Filosofia adarretan banatzen da, bere galderen arabera."},
+      {"k":"hf-metafisica","n":15,"tit":"Eztabaida metafisiko modernoa: dualismoa eta materialismoa","txt":"Metafisikak errealitatea eta izatea aztertzen ditu."},
+      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"Etika filosofiaren adar praktiko bat da."},
+      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"Filosofiak zientziarekin elkarrizketan dihardu, eta haren oinarriez arduratzen da."},
+      {"k":"hf-modernidad","n":13,"tit":"Modernitatearen jaiotza: Errenazimentua, protestantismoa eta iraultza zientifikoa","txt":"Zientziak egiazta daitezkeen arloak aztertzen ditu, eta filosofiak oinarriei buruz galdetzen du."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Filosofiak funtzio kritikoak, orientatzaileak eta analitikoak betetzen ditu."}
     ],
     "hf-historicidad": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan zer den filosofia ikusi zenuen jada; hemen haren historikotasuna eta unibertsaltasuna bereizten dituzu."},
-      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"1. Batxilergoan giza izakiari buruzko galdera ikusi zenuen jada; hemen galdera unibertsal gisa lantzen duzu, testuinguru bakoitzean berriro agertzen dena."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan zer existitzen den galdetzea ezinbestekoa dela ikusi zenuen jada; hemen ikusten duzu galdera hori historikoki nola berriro agertzen den."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan bizitza onari buruzko galdera ikusi zenuen jada; hemen ikusten duzu zergatik agertzen den berriro testuinguru desberdinetan."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Zer den filosofia; hemen haren historikotasuna eta unibertsaltasuna bereizten dituzu."},
+      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"Giza izakiari buruzko galdera; hemen galdera unibertsal gisa lantzen duzu, testuinguru bakoitzean berriro agertzen dena."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Zer existitzen den galdetzea ezinbestekoa da; hemen ikusten duzu galdera hori historikoki nola agertzen den berriro."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Bizitza onari buruzko galdera; hemen ikusten duzu zergatik agertzen den berriro testuinguru desberdinetan."}
     ],
     "hf-mito": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan mitotik logosera egindako urratsa ikusi zenuen jada; hemen haren baldintza historikoak eta tentsioak aztertzen dituzu."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan zientziaren eta filosofiaren arteko afinitatea ikusi zenuen jada; hemen mitotik logosera egindako urratsean jarraitzen diozu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Mitotik logosera egindako urratsa; hemen haren baldintza historikoak eta tentsioak aztertzen dituzu."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Zientziaren eta filosofiaren arteko afinitatea; hemen mitotik logosera egindako urratsean jarraitzen diozu."}
     ],
     "hf-preso": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan filosofiaren jatorri arrazionala ikusi zenuen jada; hemen bilaketa hori physisaren eta archéaren arazoetan zehazten duzu."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan identitatearen enigma ikusi zenuen jada; hemen aldaketaren arazo presokratikoarekin lotzen duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan itxura/errealitate aurkakotasuna ikusi zenuen jada; hemen izatearen arazo presokratikoan kokatzen duzu."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan edertasuna zenbaki gisa ikusi zenuen jada; hemen pitagorikoei berriro heltzen diezu physisaren filosofo gisa."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Filosofiaren jatorri arrazionala; hemen bilaketa hori physisaren eta archéaren arazoetan zehazten duzu."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-problema-de-la-identidad-personal","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Identitatearen enigma; hemen aldaketaren arazo presokratikoarekin lotzen duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Itxura/errealitate aurkakotasuna; hemen izatearen arazo presokratikoan kokatzen duzu."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Edertasuna zenbaki gisa; hemen pitagorikoei berriro heltzen diezu physisaren filosofo gisa."}
     ],
     "hf-platon": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan jakintza motak ikusi zenituen jada; hemen iritzia eta zientzia bereizten dituzu Platonen arabera."},
-      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"1. Batxilergoan gorputz-arima bereizketa ikusi zenuen jada; hemen Platonek Ideen teorian oinarritzen du."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan zentzumen/arrazoi tentsioa ikusi zenuen jada; hemen Platonen Ideen teoriatik azaltzen duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan zentzumenekiko susmagarritasuna ikusi zenuen jada; hemen Platonek Ideen teoria bihurtzen du."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan objetibismo morala ikusi zenuen jada; hemen Platonek oinarri metafisikoa ematen dio."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan Errepublika hiri justu gisa ikusi zenuen jada; hemen haren oinarria ezagutuko duzu: Ideen mundua."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan edertasuna zerbait objektibo gisa uler zitekeela ikusi zenuen jada; hemen Platonek Idea mailara igotzen du."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Jakintza motak; hemen iritzia eta zientzia bereizten dituzu Platonen arabera."},
+      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"Gorputzaren eta arimaren bereizketa; hemen Platonek Ideien teorian oinarritzen du."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Zentzumen/arrazoi tentsioa; hemen Platonen Ideien teoriatik azaltzen duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Zentzumenekiko susmoa; hemen Platonek Ideien teoria bihurtzen du."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Objetibismo morala; hemen Platonek oinarri metafisikoa ematen dio."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Errepublika hiri justu gisa; hemen haren oinarria ezagutzen duzu: Ideien mundua."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Edertasuna zerbait objektibo gisa uler daiteke; hemen Platonek Ideia mailara igotzen du."}
     ],
     "hf-metodos": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan jakintza filosofikoaren ezaugarriak ikusi zenituen jada; hemen metodo bihurtzen dituzu: argumentua, interpretazioa eta ikerketa."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan Aristotelesek logika sortu zuela ikusi zenuen jada; hemen metodo hori filosofia osoaren barruan kokatzen duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Jakintza filosofikoaren ezaugarriak; hemen metodo bihurtzen dituzu: argumentua, interpretazioa eta ikerketa."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"Aristotelesek sortu zuen logika; hemen metodo hori filosofia osoaren barruan kokatzen duzu."}
     ],
     "hf-ilustracion": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan jarrera kritikoa ikusi zenuen jada; hemen Ilustrazioak arrazoimenaren proiektu publiko bihurtzen du."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan engainatu ez uzteko ideia ikusi zenuen jada; hemen sapere auderen lema ilustratu gisa garatzen duzu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan autonomia morala ikusi zenuen jada; hemen proiektu ilustratuaren barruan kokatzen duzu."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan olatu feministak ikusi zenituen jada; hemen lehenak arrazoi ilustratuaren bere zatia eskatzen du."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Jarrera kritikoa; hemen Ilustrazioak arrazoimenaren proiektu publiko bihurtzen du."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Engainatzen ez uzteko ideia; hemen sapere aude lema ilustratu gisa garatzen duzu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Autonomia morala; hemen proiektu ilustratuaren barruan kokatzen duzu."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Olatu feministak; hemen lehenak arrazoi ilustratuaren bere zatia eskatzen du."}
     ],
     "hf-kant": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan filosofiaren adarrak ikusi zenituen jada; hemen Kantek bere lau galderetan antolatzen ditu eta metafisika aztertzen du."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan «zer ezagutu dezakegu?» galdera ikusi zenuen jada; hemen Kanten proiektu kritiko gisa aztertzen duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan zer den metafisika ikusi zenuen jada; hemen Kantek aztertzen du zergatik ezin den jakintza zientifiko bat izan."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan Kant estetikoa ikusi zenuen jada; hemen haren arrazoimenaren kritikaren barruan kokatzen duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Filosofiaren adarrak; hemen Kantek bere lau galderetan antolatzen ditu eta metafisika aztertzen du."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"«Zer ezagutu dezakegu?» galdera; hemen Kanten proiektu kritiko gisa aztertzen duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Zer den metafisika; hemen Kantek aztertzen du zergatik ezin den jakintza zientifiko bat izan."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Kant estetikoa; hemen haren arrazoimenaren kritikaren barruan kokatzen duzu."}
     ],
     "hf-metafisica": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan zer den metafisika ikusi zenuen jada; hemen dualismo eta materialismoaren arteko eztabaida modernoan sartzen zara."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan dualismo/monismo aurkakotasuna ikusi zenuen jada; hemen metafisika modernoan kokatzen duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan errealitate motak ikusi zenituen jada; hemen dualismo eta materialismoaren arteko eztabaida modernoa ikusten duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Zer den metafisika; hemen dualismo eta materialismoaren arteko eztabaida modernoan sartzen zara."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Dualismo/monismo aurkakotasuna; hemen metafisika modernoan kokatzen duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Errealitate motak; hemen dualismo eta materialismoaren arteko eztabaida modernoa ikusten duzu."}
     ],
     "hf-etica-deber": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan etika adar bat dela ikusi zenuen jada; hemen zorioneko etikak eta betebeharreko etikak bereizten dituzu."},
-      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"1. Batxilergoan pertsonaren ideia ikusi zenuen jada; hemen Kantek helburu bera eta duintasun gisa oinarritzen du."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan askatasunaren arazoa ikusi zenuen jada; hemen Kantek betebeharreko etikarako eskatzen du."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan Kanten autonomia ikusi zenuen jada; hemen betebeharreko etikan integratzen duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Etika filosofiaren adar bat da; hemen zorionaren etikak eta betebeharraren etikak bereizten dituzu."},
+      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"Pertsonaren ideia; hemen Kantek helburu bere baitan gisa eta duintasun gisa oinarritzen du."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Askatasunaren arazoa; hemen Kantek betebeharraren etikarako eskatzen du."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Kanten autonomia; hemen betebeharraren etikan integratzen duzu."}
     ],
     "hf-analitica": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan filosofiaren eta zientziaren arteko harremana ikusi zenuen jada; hemen zientziaren filosofia eta bira linguistikoa aztertzen dituzu."},
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan hizkuntzak pertsona definitzen duela ikusi zenuen jada; hemen hizkuntzak nola antolatzen duen mundua aztertzen duzu."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan epaiketen egia ikusi zenuen jada; hemen hizkuntza eta logikaren ikuspegitik aztertzen duzu."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan Fregeren eta Russellen logika ikusi zenituen jada; hemen ulertzen duzu zergatik nahi zuen Russellek mundua hitzetan antolatu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan Ayerren emotiboa ikusi zenuen jada; hemen filosofia analitikoan kokatzen duzu."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan artea definitzeko arazoa ikusi zenuen jada; hemen Wittgenstein eta familia-antzekotasunekin birpentsatzen duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Filosofiaren eta zientziaren arteko harremana; hemen zientziaren filosofia eta bira linguistikoa aztertzen dituzu."},
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/conciencia-lenguaje-y-persona","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Hizkuntzak pertsona definitzen du; hemen hizkuntzak mundua nola antolatzen duen aztertzen duzu."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Judizioen egia; hemen hizkuntzaren eta logikaren ikuspegitik aztertzen duzu."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"Fregeren eta Russellen logika; hemen ulertzen duzu zergatik nahi zuen Russellek mundua hitzetan antolatu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Ayerren emotibismoa; hemen filosofia analitikoan kokatzen duzu."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Artea definitzeko arazoa; hemen Wittgenstein eta familia-antzekotasunekin birpentsatzen duzu."}
     ],
     "hf-modernidad": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan filosofia-zientzia elkarrizketa ikusi zenuen jada; hemen iraultza zientifikoak ezaguera moderno berreraikitzera behartzen du."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan jakintza zientifikoa ikusi zenuen jada; hemen iraultza zientifiko modernoan kokatzen duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Filosofia-zientzia elkarrizketa; hemen iraultza zientifikoak ezaguera moderno berreraikitzera behartzen du."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Jakintza zientifikoa; hemen iraultza zientifiko modernoan kokatzen duzu."}
     ],
     "hf-siglo21": [
-      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"1. Batxilergoan filosofia zertarako balio duen ikusi zenuen jada; hemen funtzio horiek XXI. mendeko erronkei aplikatzen diezu."},
-      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"Gizakia zientzien arabera: hominizazioa eta humanizazioa","txt":"1. Batxilergoan kulturak identitatea eta arauak eraikitzen dituela ikusi zenuen jada; hemen genero- eta gorputz-arauak eraikuntza sozial gisa aztertzen dituzu."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan egia-ostearen arazoa ikusi zenuen jada; hemen XXI. mendeko erronketan txertatzen duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan adimen artifizialaren arazoa ikusi zenuen jada; hemen mundu birtualaren eta zainketen erronkekin lotzen duzu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan zainketen etika ikusi zenuen jada; hemen XXI. mendeko erronkei aplikatzen diozu."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan erronka globalak ikusi zenituen jada; hemen XXI. mendeko arazoen mapa bihurtzen dira."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan irudiaren zentraltasuna ikusi zenuen jada; hemen XXI. mendeko erronka gisa aztertzen duzu."}
+      {"k":"fil-t1","n":1,"tit":"Zer da filosofia?","txt":"Filosofiak zertarako balio duen; hemen funtzio horiek XXI. mendeko erronkei aplikatzen dizkiezu."},
+      {"k":"fil-t2","ir":"fil-t2-ciencias/la-socializacion-aprender-a-ser-humano","n":2,"tit":"Gizakia zientzien arabera: hominizazioa eta humanizazioa","txt":"Kulturak identitatea eta arauak eraikitzen ditu; hemen genero- eta gorputz-arauak eraikuntza sozial gisa aztertzen dituzu."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Egia-ostearen arazoa; hemen XXI. mendeko erronketan txertatzen duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Adimen artifizialaren arazoa; hemen mundu birtualaren eta zainketen erronkekin lotzen duzu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Zainketen etika; hemen XXI. mendeko erronkei aplikatzen diozu."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Erronka globalak; hemen XXI. mendeko arazoen mapa bihurtzen dira."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Irudiaren zentraltasuna; hemen XXI. mendeko erronka gisa aztertzen duzu."}
     ],
     "fil-t2": [
-      {"k":"hf-antropologia","n":7,"tit":"Antropologia klasikoa: Sokrates, Platon eta Aristoteles","txt":"1. Batxilergoan ikusi duzu giza izakia bere buruarentzat enigma bat dela."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"1. Batxilergoan ikusi duzu giza izakiak bakarrik galdetzen diola bere buruari zer den."},
-      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"1. Batxilergoan galdera bat ireki duzu zientifikoa baino zerbait gehiago dena."},
-      {"k":"hf-sofistas","n":5,"tit":"Greziako Ilustrazioa: sofistak, Sokrates eta Aspasia","txt":"1. Batxilergoan ezaugarri natural eta ezaugarri kulturalen artean bereizi duzu."},
-      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"1. Batxilergoan ikusi duzu Aristotelesek giza izakia zôon politikón gisa definitzen duela."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan ikusi duzu identitatea kultura baten barruan eratzen dela."},
-      {"k":"hf-metafisica","n":15,"tit":"Eztabaida metafisiko modernoa: dualismoa eta materialismoa","txt":"1. Batxilergoan gorputz-buru arazoa eta jarrera dualista eta monista ikusi dituzu."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan ikusi duzu dualismoak gorputza eta arima bereizten dituela."},
-      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"1. Batxilergoan autokontzientzia eta introspekzioa ikusi dituzu."},
-      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"1. Batxilergoan ikusi duzu hizkuntza sakonki gizatiar ezaugarria dela."},
-      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"1. Batxilergoan pertsonaren nozioa ikusi duzu, izaki kontziente eta hizkuntzadun gisa."},
-      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"1. Batxilergoan nortasun pertsonalaren arazoa ikusi duzu Teseoren ontziarena."},
-      {"k":"hf-etica","n":8,"tit":"Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia","txt":"1. Batxilergoan zentzua bizitzaren helburu gisa bereizi duzu."},
-      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"1. Batxilergoan ikusi duzu bizitzaren zentzuari erantzun desberdinak daudela."}
+      {"k":"hf-antropologia","n":7,"tit":"Antropologia klasikoa: Sokrates, Platon eta Aristoteles","txt":"Gizakia enigma bat da bere buruarentzat."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"Gizakiak bakarrik galdetzen dio bere buruari zer den."},
+      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"Gizakiari buruzko galdera, zientifikoa ez ezik beste zerbait ere badena."},
+      {"k":"hf-sofistas","n":5,"tit":"Greziako Ilustrazioa: sofistak, Sokrates eta Aspasia","txt":"Ezaugarri naturalen eta ezaugarri kulturalen arteko bereizketa."},
+      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"Aristotelesek zôon politikón gisa definitzen du gizakia."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Identitatea kultura baten barruan eratzen da."},
+      {"k":"hf-metafisica","n":15,"tit":"Eztabaida metafisiko modernoa: dualismoa eta materialismoa","txt":"Gogo-gorputz arazoa, eta jarrera dualista eta monista."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Dualismoak gorputza eta arima bereizten ditu."},
+      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"Autokontzientzia eta introspekzioa."},
+      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"Hizkuntza ezaugarri sakonki gizatiarra da."},
+      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"Pertsonaren nozioa, izaki kontziente eta hizkuntzadun gisa."},
+      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"Nortasun pertsonalaren arazoa, Teseoren ontziarekin."},
+      {"k":"hf-etica","n":8,"tit":"Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia","txt":"Zentzua, bizitzaren helburu gisa."},
+      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"Bizitzaren zentzuari buruzko hainbat erantzun daude."}
     ],
     "hf-antropologia": [
-      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"1. Batxilergoan giza izakiak bere izateari buruz galdetzen diola ikusi zenuen jada; hemen Sokratesek galdetze hori metodo filosofiko bihurtzen du."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan Aristotelesen substantzia ikusi zenuen jada; hemen arima gorputzaren forma gisa ulertzeko erabiltzen duzu."}
+      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"Gizakiak bere izateari buruz galdetzen du; hemen Sokratesek galdetze hori metodo filosofiko bihurtzen du."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Aristotelesen substantzia; hemen arima gorputzaren forma gisa ulertzeko erabiltzen duzu."}
     ],
     "hf-existencialismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan giza izakia bere galderaren subjektu eta objektu dela ikusi zenuen jada; hemen existentzialismoa autoerreferentzia horretatik abiatzen da."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan Ortega eta perspektibismoa ikusi zenituen jada; hemen arrazoi bitalaren filosofia espainiarrean integratzen dituzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan denbora eta aldaketari buruzko galdera ikusi zenuen jada; hemen Heideggerrek giza existentziari eramaten dio."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan askatasunik gabe ez dagoela moralik ikusi zenuen jada; hemen Sartrek askatasuna existentziaren baldintza erradikal bihurtzen du."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-ser-humano-un-enigma-para-si-mismo","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Gizakia bere galderaren subjektua eta objektua da; hemen existentzialismoa autoerreferentzia horretatik abiatzen da."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Ortega eta perspektibismoa; hemen arrazoi bitalaren filosofia espainiarrean integratzen dituzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Denbora eta aldaketari buruzko galdera; hemen Heideggerrek giza existentziara eramaten du."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Askatasunik gabe ez dago moralik; hemen Sartrek existentziaren baldintza erradikal bihurtzen du askatasuna."}
     ],
     "hf-sofistas": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan natura-kultura tentsioa ikusi zenuen jada; hemen sofistek physis/nomos gisa formulatzen dute."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan falaziak ikusi zenituen jada; hemen ikusten duzu zergatik aurre egin zien Sokratesek sofistei hitzaren erabilera manipulatzaileagatik."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan erlatibismo morala ikusi zenuen jada; hemen polisean eta Protagorasengan kokatzen duzu."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/naturaleza-o-cultura-un-animal-biologico-y-cultural","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Natura-kultura tentsioa; hemen sofistek physis/nomos gisa formulatzen dute."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"Falaziak; hemen ikusten duzu zergatik aurre egin zien Sokratesek sofistei hitzaren erabilera manipulatzaileagatik."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Erlatibismo morala; hemen polisean eta Protagorasengan kokatzen duzu."}
     ],
     "hf-politica": [
-      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"1. Batxilergoan animalia politikoaren definizioa ikusi zenuen jada; hemen politika klasikoaren barruan garatzen duzu."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan nola definitu ikusi zenuen jada; hemen tresna hori erabiltzen duzu ulertzeko zergatik deitzen dion Aristotelesek giza izakiari 'animalia politikoa'."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan giza izakia animalia sozial eta politiko gisa ikusi zenuen jada; hemen Platonek eta Aristotelesek beren testuekin oinarritzen dute."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan arteak polisaren balioak transmititzen dituela ikusi zenuen jada; hemen ikusten duzu nola arautzen duen Platonek bere hiri idealean."}
+      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"Animalia politikoaren definizioa; hemen politika klasikoaren barruan garatzen duzu."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"Definizioa; hemen tresna hori erabiltzen duzu ulertzeko zergatik deitzen dion Aristotelesek gizakiari «animalia politikoa»."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Giza izakia animalia sozial eta politiko gisa; hemen Platonek eta Aristotelesek beren testuekin oinarritzen dute."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Arteak polisaren balioak transmititzen ditu; hemen ikusten duzu Platonek nola arautzen duen bere hiri idealean."}
     ],
     "hf-racionalismo": [
-      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"1. Batxilergoan barne-begirada ikusi zenuen jada; hemen Descartesek lehen ziurtasun bihurtzen du."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan ezagutzaren iturrien arazoa ikusi zenuen jada; hemen Descartes eta Humegan gorpuzten duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan buru-gorputz dualismoa ikusi zenuen jada; hemen arrazionalismo kartesiarraren barruan aztertzen duzu."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan dedukzio eta indukzioaren arteko aldea ikusi zenuen jada; hemen arrazionalismoa eta enpirismoa bereizteko erabiltzen duzu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan Humeren etika emotiboa ikusi zenuen jada; hemen haren enpirismoarekin lotzen duzu."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan Hume estetikoa ikusi zenuen jada; hemen enpirismo klasikoaren figura nagusi gisa aztertzen duzu."}
+      {"k":"fil-t2","n":2,"tit":"Gizakia: begirada filosofikoa","txt":"Barne-begirada; hemen Descartesek lehen ziurtasun bihurtzen du."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Ezagutzaren iturrien arazoa; hemen Descartes eta Humegan gorpuzten duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Gogo-gorputz dualismoa; hemen arrazionalismo kartesiarraren barruan aztertzen duzu."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"Dedukzio eta indukzioaren arteko aldea; hemen arrazionalismoa eta enpirismoa bereizteko erabiltzen duzu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Humeren etika emotibista; hemen haren enpirismoarekin lotzen duzu."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Hume estetikoa; hemen enpirismo klasikoaren figura nagusi gisa aztertzen duzu."}
     ],
     "hf-etica": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan bizitzaren helburuari buruzko galdera ikusi zenuen jada; hemen Aristotelesek eudaimoniarekin erantzuten dio."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan moral eta etikaaren arteko aldea ikusi zenuen jada; hemen egile klasikoetan kokatzen duzu."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan emozioen eginkizun hezitzailea artean ikusi zenuen jada; hemen Aristotelesen etikarekin lotzen duzu."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Bizitzaren helburuari buruzko galdera; hemen Aristotelesek eudaimoniarekin erantzuten dio."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Moralaren eta etikaren arteko aldea; hemen egile klasikoetan kokatzen duzu."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Emozioek artean duten eginkizun hezitzailea; hemen Aristotelesen etikarekin lotzen duzu."}
     ],
     "hf-helenismo": [
-      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"1. Batxilergoan zentzuari buruzko erantzunak ikusi zenituen jada; hemen eskola helenistikoen terapiak alderatzen dituzu."},
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan eszeptizismoa jarrera gisa ikusi zenuen jada; hemen eskola helenistiko gisa aztertzen duzu."},
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan askatasunari buruzko eztabaida ikusi zenuen jada; hemen eskola helenistikoetan ikusten duzu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan etika eudaimonista ikusi zenuen jada; hemen bere deribazio helenistikoak ikusten dituzu."}
+      {"k":"fil-t2","ir":"fil-t2-ampliacion/el-sentido-de-la-existencia","n":2,"tit":"Zabaltzeko: gorputza eta gogoa, kultura, nortasuna eta zentzua","txt":"Zentzuari buruzko erantzunak; hemen eskola helenistikoen terapiak alderatzen dituzu."},
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Eszeptizismoa jarrera gisa; hemen eskola helenistiko gisa aztertzen duzu."},
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Askatasunari buruzko eztabaida; hemen eskola helenistikoetan ikusten duzu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Etika eudaimonista; hemen haren bilakaera helenistikoak ikusten dituzu."}
     ],
     "fil-t3": [
-      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"1. Batxilergoan giza ezagutzaren mugen inguruko galdera ireki duzu."},
-      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"1. Batxilergoan zentzumenak eta arrazoia ezagutzaren iturri lehiakide gisa ikusi dituzu."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan zentzumenak eta arrazoia ezagutzarako bide gisa bereizi dituzu."},
-      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"1. Batxilergoan eszeptizismoa ezagutzaren aurreko jarrera gisa ikusi duzu."},
-      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"1. Batxilergoan egia gure epaiketen propietate gisa ikusi duzu."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche eta postmodernitatea: Habermas hausleeen aurrean","txt":"1. Batxilergoan egiaren nozioa eta bere irizpideak aztertu dituzu."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan egia-ostea eta albiste faltsuek nola manipulatzen duten sinesmena ikusi duzu."},
-      {"k":"hf-modernidad","n":13,"tit":"Modernitatearen jaiotza: Errenazimentua, protestantismoa eta iraultza zientifikoa","txt":"1. Batxilergoan zientzia ezagutza arrazionalen sistema gisa ikusi duzu."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"1. Batxilergoan Ortegaren perspektibismoa eta irudikapenaren eginkizuna ikusi dituzu."},
-      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"1. Batxilergoan ezagutzeak engainua saihesteko balio duela ikusi duzu."},
-      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"1. Batxilergoan bistakoa dirudiena ez fidatzea ikasi duzu."},
-      {"k":"hf-mito","n":3,"tit":"Filosofiaren sorrera: mitotik logosera","txt":"1. Batxilergoan zientzia eta filosofia jarrera arrazional beretik sortzen direla ikusi duzu."}
+      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"Giza ezagutzaren mugei buruzko galdera."},
+      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"Zentzumenak eta arrazoia lehian ari dira ezagutzaren iturri gisa."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Zentzumenak eta arrazoia, ezagutzarako bide gisa."},
+      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"Eszeptizismoa, ezagutzaren aurreko jarrera gisa."},
+      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"Egia, gure judizioen ezaugarri gisa."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche eta postmodernitatea: Habermas hausleeen aurrean","txt":"Egiaren nozioa eta haren irizpideak."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Egia-osteak eta albiste faltsuek nola manipulatzen duten sinesmena."},
+      {"k":"hf-modernidad","n":13,"tit":"Modernitatearen jaiotza: Errenazimentua, protestantismoa eta iraultza zientifikoa","txt":"Zientzia, ezagutza arrazionalen sistema gisa."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"Ortegaren perspektibismoa eta irudikapenaren eginkizuna."},
+      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"Ezagutzeak engainatzen ez uzteko balio du."},
+      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"Bistakoa dirudienaz mesfidatzea."},
+      {"k":"hf-mito","n":3,"tit":"Filosofiaren sorrera: mitotik logosera","txt":"Zientzia eta filosofia jarrera arrazional beretik sortzen dira."}
     ],
     "hf-posmodernidad": [
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan egiaren auzia ikusi zenuen jada; hemen Nietzscherekin eta postmodernitatearekin krisian jartzen duzu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan Nietzscheren susmoa ikusi zenuen jada; hemen bere ondare postmodernoa ikusten duzu."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan Duchamp-en haustura ikusi zenuen jada; hemen postmodernitatearen sintoma gisa irakurtzen duzu."}
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Egiaren auzia; hemen Nietzscherekin eta postmodernitatearekin krisian jartzen duzu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Nietzscheren susmoa; hemen haren ondare postmodernoa ikusten duzu."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Duchamp-en haustura; hemen postmodernitatearen sintoma gisa irakurtzen duzu."}
     ],
     "hf-sospecha": [
-      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"1. Batxilergoan engainua saihesteko beharra ikusi zenuen jada; hemen susmo filosofiko gisa aplikatzen duzu."},
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan Nietzscheren susmo morala ikusi zenuen jada; hemen Marx eta Freudrekin alderatzen duzu."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan Marxen kritika desberdinen arteko itunari buruz ikusi zenuen jada; hemen Marxek susmo ekonomikoa irekitzen du."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan arteak balioak eta interesak transmititzen dituela ikusi zenuen jada; hemen susmo filosofikoa aplikatzen duzu."}
+      {"k":"fil-t3","n":3,"tit":"Zer ezagut dezakegu?","txt":"Engainatzen ez uzteko beharra; hemen susmo filosofiko gisa aplikatzen duzu."},
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Nietzscheren susmo morala; hemen Marx eta Freudrekin alderatzen duzu."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Desberdinen arteko itunaren kritika marxista; hemen Marxek susmo ekonomikoa abiarazten du."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Arteak balioak eta interesak transmititzen ditu; hemen susmo filosofikoa aplikatzen duzu."}
     ],
     "fil-metafisica": [
-      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"1. Batxilergoan zientziak metafisika ordezten ez duela ikusi duzu."},
-      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"1. Batxilergoan errealitasunari eta existentziari buruzko galdera ireki duzu."},
-      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"1. Batxilergoan Parmenidesen susmoa ikusi duzu: mundua ez da dirudiena."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan erreala agerizkoa ez dena izan daitekeela ikusi duzu."},
-      {"k":"hf-metafisica","n":15,"tit":"Eztabaida metafisiko modernoa: dualismoa eta materialismoa","txt":"1. Batxilergoan monismoa, pluralismoa, idealismoa eta materialismoa bereizi dituzu."},
-      {"k":"hf-antropologia","n":7,"tit":"Antropologia klasikoa: Sokrates, Platon eta Aristoteles","txt":"1. Batxilergoan substantzia materia eta formaz osatutako zehatzaren gisa ikusi duzu."},
-      {"k":"hf-medieval","n":11,"tit":"Erdi Aroko filosofia: etapak, metodoak eta unibertsalen arazoa","txt":"1. Batxilergoan substantzia, esentzia eta istripuak bereizi dituzu."},
-      {"k":"hf-fe-razon","n":12,"tit":"Fedea eta arrazoia: filosofia grekoaren asimilazioa eta Jainkoaren existentzia","txt":"1. Batxilergoan esentzia eta existentzia banandu dituzu."},
-      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"1. Batxilergoan Descartesen dualismoa eta bere elkarreragin-arazoa ikusi dituzu."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan adimen artifizial batek pentsatu ahal izango ote lukeen galdetu duzu."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"1. Batxilergoan denborak identitatearen arazoa planteatzen duela ikusi duzu."},
-      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"1. Batxilergoan determinismoa, libertarismoa eta bateragarritasuna bereizi dituzu."},
-      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"1. Batxilergoan askatasunik gabe ez lukeela zentzurik errua leporatzeak edo zoriontzeak ikusi duzu."}
+      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"Zientziak ez du metafisika ordezten."},
+      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"Errealitateari eta existentziari buruzko galdera."},
+      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"Parmenidesen susmoa: mundua ez da dirudiena."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Baliteke erreala ez izatea itxuraz agertzen dena."},
+      {"k":"hf-metafisica","n":15,"tit":"Eztabaida metafisiko modernoa: dualismoa eta materialismoa","txt":"Monismoa, pluralismoa, idealismoa eta materialismoa."},
+      {"k":"hf-antropologia","n":7,"tit":"Antropologia klasikoa: Sokrates, Platon eta Aristoteles","txt":"Substantzia gauza konkretua da, materiaz eta formaz osatua."},
+      {"k":"hf-medieval","n":11,"tit":"Erdi Aroko filosofia: etapak, metodoak eta unibertsalen arazoa","txt":"Substantzia, esentzia eta akzidenteak."},
+      {"k":"hf-fe-razon","n":12,"tit":"Fedea eta arrazoia: filosofia grekoaren asimilazioa eta Jainkoaren existentzia","txt":"Esentziaren eta existentziaren arteko bereizketa."},
+      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"Descartesen dualismoa eta haren elkarreragin-arazoa."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Adimen artifizial batek pentsa ote dezakeen."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"Denborak identitatearen arazoa planteatzen du."},
+      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"Determinismoa, libertarismoa eta konpatibilismoa."},
+      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"Askatasunik gabe, ez luke zentzurik errua leporatzeak edo zoriontzeak."}
     ],
     "hf-medieval": [
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan esentzia zer den ikusi zenuen jada; hemen Erdi Aroko eztabaida ikusten duzu: adimentik kanpo existitzen ote den."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan A, E, I, O proposizioak ikusi zenituen jada; hemen galdetzen duzu ea haien termino unibertsalek benetan existitzen duten."}
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Esentzia zer den; hemen Erdi Aroko eztabaida ikusten duzu: adimentik kanpo existitzen ote den."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"A, E, I, O proposizioak; hemen galdetzen duzu ea haien termino unibertsalek benetan existitzen duten."}
     ],
     "hf-fe-razon": [
-      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"1. Batxilergoan esentzia eta existentziaren arteko bereizketa ikusi zenuen jada; hemen Tomasek Jainkoa aipatzeko erabiltzen du."},
-      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"1. Batxilergoan Ockhamen labana ikusi zenuen jada; hemen Guillermo de Ockhamen pentsamoldearekin eta bere fede-arrazoi idearekin lotzen duzu."}
+      {"k":"fil-metafisica","n":"M","tit":"Errealitatea: zer dago eta nolakoa da? (Metafisika)","txt":"Esentzia eta existentziaren arteko bereizketa; hemen Tomasek Jainkoa aipatzeko erabiltzen du."},
+      {"k":"fil-t4","n":4,"tit":"Logika eta argudiaketa","txt":"Ockhamen labana; hemen Guillermo de Ockhamen pentsamoldearekin eta bere fede-arrazoi idearekin lotzen duzu."}
     ],
     "fil-t4": [
-      {"k":"hf-metodos","n":2,"tit":"Filosofiaren metodoak","txt":"1. Batxilergoan logika Aristotelesen eskutik jaio zela ikusi duzu, arrazonamenduen formaren azterketa gisa."},
-      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"1. Batxilergoan dedukzioak ondorioa bermatzen duela eta indukzioak bakarrik probable egiten duela ikusi duzu."},
-      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"1. Batxilergoan Fregek eta Russellek informatikaren eta filosofia analitikoaren oinarria den logika formala sortu zutela ikusi duzu."},
-      {"k":"hf-medieval","n":11,"tit":"Erdi Aroko filosofia: etapak, metodoak eta unibertsalen arazoa","txt":"1. Batxilergoan proposizio kategorikoek S guztiei edo batzuei buruz hitz egiten dutela ikusi duzu."},
-      {"k":"hf-sofistas","n":5,"tit":"Greziako Ilustrazioa: sofistak, Sokrates eta Aspasia","txt":"1. Batxilergoan falaziak ezagutzea engainuaren eta manipulazioaren aurka babestea dela ikusi duzu."},
-      {"k":"hf-fe-razon","n":12,"tit":"Fedea eta arrazoia: filosofia grekoaren asimilazioa eta Jainkoaren existentzia","txt":"1. Batxilergoan Ockhamen labanak beharrik gabe suposaketa ugaltzea eskatzen ez duela ikusi duzu."},
-      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"1. Batxilergoan definizio on batek genero hurbila eta diferentzia espezifikoa uztartzen dituela ikusi duzu."}
+      {"k":"hf-metodos","n":2,"tit":"Filosofiaren metodoak","txt":"Logika Aristotelesekin jaio zen, arrazoibidearen formaren azterketa gisa."},
+      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"Dedukzioak ondorioa bermatzen du, eta indukzioak probable bihurtzen du soilik."},
+      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"Fregek eta Russellek sortu zuten informatikaren eta filosofia analitikoaren oinarria den logika formala."},
+      {"k":"hf-medieval","n":11,"tit":"Erdi Aroko filosofia: etapak, metodoak eta unibertsalen arazoa","txt":"Proposizio kategorikoek S guztiei edo S batzuei buruz hitz egiten dute."},
+      {"k":"hf-sofistas","n":5,"tit":"Greziako Ilustrazioa: sofistak, Sokrates eta Aspasia","txt":"Falaziak ezagutzea engainutik eta manipulaziotik babestea da."},
+      {"k":"hf-fe-razon","n":12,"tit":"Fedea eta arrazoia: filosofia grekoaren asimilazioa eta Jainkoaren existentzia","txt":"Ockhamen labanak suposizioak beharrik gabe ez ugaltzeko eskatzen du."},
+      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"Definizio on batek genero hurbila eta diferentzia espezifikoa uztartzen ditu."}
     ],
     "fil-t5": [
-      {"k":"hf-etica","n":8,"tit":"Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia","txt":"1. Batxilergoan moral eta etika bereizi dituzu eta bizitza onari buruzko galdera ireki duzu."},
-      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"1. Batxilergoan bizitza onari buruzko galdera arazo etiko gisa planteatu duzu."},
-      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"1. Batxilergoan moralak askatasuna aurresuposatzen duela ikusi duzu eta Kantek autonomia heteronomiaren aurka jartzen duela."},
-      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"1. Batxilergoan askatasuna eta erantzukizun morala lotu dituzu."},
-      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"1. Batxilergoan zoriona bilatzen duten etika materialak aztertu dituzu."},
-      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"1. Batxilergoan autonomia eta heteronomia aurkaratu dituzu."},
-      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"1. Batxilergoan Humeren emozionismoa ikusi duzu: epaiketa moralek sentimenduak adierazten dituzte."},
-      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"1. Batxilergoan Ayerrek emozionismoa hizkuntza moralaren analisi bihurtzen duela ikusi duzu."},
-      {"k":"hf-sofistas","n":5,"tit":"Greziako Ilustrazioa: sofistak, Sokrates eta Aspasia","txt":"1. Batxilergoan objektibismo, erlatibismo eta subjektibismo morala bereizi dituzu."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan objektibismo moralak egia moral unibertsalak baieztatzen dituela ikusi duzu."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarismoa eta liberalismoa: kapitalismoaren oinarriak","txt":"1. Batxilergoan Bentham-en kalkulu zoriongarria aztertu duzu."},
-      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"1. Batxilergoan Nietzscheren moralaren genealogia ikusi duzu."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche eta postmodernitatea: Habermas hausleeen aurrean","txt":"1. Batxilergoan Nietzscheren moralaren kritika aztertu duzu."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan Noddings eta Trontoren zaintzaren etika aztertu duzu."},
-      {"k":"hf-beauvoir","n":26,"tit":"Feminismo garaikidea: Simone de Beauvoir","txt":"1. Batxilergoan zaintzaren etika teoria propio gisa ikusi duzu."},
-      {"k":"hf-capitalismo","n":22,"tit":"Kapitalismoaren kritika: Marxetik Rawlsera","txt":"1. Batxilergoan gutxieneko etika eta gehienezko etikak bereizi dituzu."}
+      {"k":"hf-etica","n":8,"tit":"Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia","txt":"Moralaren eta etikaren arteko aldea, eta bizitza onari buruzko galdera."},
+      {"k":"hf-historicidad","n":1,"tit":"Filosofiaren historikotasuna eta unibertsaltasuna","txt":"Bizitza onari buruzko galdera, arazo etiko gisa."},
+      {"k":"hf-etica-deber","n":20,"tit":"Zoriontasunaren etikak eta betebeharraren etikak: Kant utilitarismoaren aurrean","txt":"Moralak askatasuna aurresuposatzen du, eta Kantek autonomia eta heteronomia kontrajartzen ditu."},
+      {"k":"hf-existencialismo","n":25,"tit":"Existentzialismoa: Heidegger, Sartre eta filosofia espainiarra","txt":"Askatasunaren eta erantzukizun moralaren arteko lotura."},
+      {"k":"hf-helenismo","n":10,"tit":"Helenismoa: zinismoa, estoizismoa, epikureismoa eta eszeptizismoa","txt":"Zoriona bilatzen duten etika materialak."},
+      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"Autonomia, heteronomiaren aurrean."},
+      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"Humeren emotibismoa: judizio moralek sentimenduak adierazten dituzte."},
+      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"Ayerrek hizkuntza moralaren analisi bihurtzen du emotibismoa."},
+      {"k":"hf-sofistas","n":5,"tit":"Greziako Ilustrazioa: sofistak, Sokrates eta Aspasia","txt":"Objektibismo, erlatibismo eta subjektibismo morala."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Objektibismo moralak egia moral unibertsalak baieztatzen ditu."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarismoa eta liberalismoa: kapitalismoaren oinarriak","txt":"Benthamen kalkulu felizifikoa."},
+      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"Nietzscheren moralaren genealogia."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche eta postmodernitatea: Habermas hausleeen aurrean","txt":"Nietzschek moralari egindako kritika."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Noddingsen eta Trontoren zaintzaren etika."},
+      {"k":"hf-beauvoir","n":26,"tit":"Feminismo garaikidea: Simone de Beauvoir","txt":"Zaintzaren etika, teoria propio gisa."},
+      {"k":"hf-capitalismo","n":22,"tit":"Kapitalismoaren kritika: Marxetik Rawlsera","txt":"Gutxienekoen etika eta gehienekoen etikak."}
     ],
     "hf-utilitarismo": [
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan utilitarismoa ikusi zenuen jada; hemen liberalismoarekin eta kapitalismoarekin lotzen duzu."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan ideologia handiak ikusi zenituen jada; hemen liberalismoa kapitalismoren oinarri gisa aztertzen da."}
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Utilitarismoa; hemen liberalismoarekin eta kapitalismoarekin lotzen duzu."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Ideologia handiak; hemen liberalismoa kapitalismoaren oinarri gisa aztertzen da."}
     ],
     "hf-beauvoir": [
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan zaintzaren etika ikusi zenuen jada; hemen feminismo garaikidean kokatzen duzu."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan feminismoaren uhinak ikusi zenituen jada; hemen bere ideiak sakon pentsatzen dira Beauvoir eta Butlerrekin."}
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Zaintzaren etika; hemen feminismo garaikidean kokatzen duzu."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Feminismoaren olatuak; hemen haren ideiak sakon pentsatzen dira Beauvoir eta Butlerrekin."}
     ],
     "hf-capitalismo": [
-      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"1. Batxilergoan gutxieneko etika ikusi zenuen jada; hemen Rawls eta Habermasen bidez lotzen duzu."},
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan ezjakintasunaren beilua ikusi zenuen jada; hemen Rawls Marxek irekitako eztabaidaren amaieran ulertzen da."},
-      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"1. Batxilergoan artearen eginkizun politikoari buruzko eztabaida ikusi zenuen jada; hemen kapitalismoren kritikan kokatzen duzu."}
+      {"k":"fil-t5","n":5,"tit":"Etikaren galderak","txt":"Gutxienekoen etika; hemen Rawlsekin eta Habermasekin lotzen duzu."},
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Ezjakintasunaren beloa; hemen Rawls Marxek irekitako eztabaidaren amaieran ulertzen da."},
+      {"k":"fil-t7","n":7,"tit":"Zer da artea? (Estetika)","txt":"Artearen eginkizun politikoari buruzko eztabaida; hemen kapitalismoaren kritikan kokatzen duzu."}
     ],
     "fil-t6": [
-      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"1. Batxilergoan gizakia «animalia politiko» dela ikusi duzu; 2. Batxilergoan ikusiko duzu nola Platonek eta Aristotelesek filosofia politikoa oinarritu zuten."},
-      {"k":"hf-contrato","n":16,"tit":"Gizartearen eta boterearen jatorria: Machiavelli eta gizarte-kontratua","txt":"1. Batxilergoan Estatua komunitate naturalaren aurreko itun gisa ikusi duzu; 2. Batxilergoan Hobbes, Locke eta Rousseau beren testu propioetan irakurriko dituzu."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan Platonekin hiri justua imajinatu duzu; 2. Batxilergoan hura sostengatzen duen Ideen teoria ikusiko duzu."},
-      {"k":"hf-capitalismo","n":22,"tit":"Kapitalismoaren kritika: Marxetik Rawlsera","txt":"1. Batxilergoan gizarte justua ezjakintasunaren beiluaren atzean diseinatu duzu; 2. Batxilergoan Rawls kapitalismoren kritikarekiko erantzun gisa agertuko da."},
-      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarismoa eta liberalismoa: kapitalismoaren oinarriak","txt":"1. Batxilergoan liberalismoa eta sozialismoa zehaztu dituzu; 2. Batxilergoan liberalismoaren oinarri filosofikoak eta bere kritika ikusiko dituzu."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan gaurko erronkei begiratu diezu; 2. Batxilergoan XXI. mendeko filosofoekin pentsatuko dituzu."},
-      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"1. Batxilergoan feminismoaren uhinak jorratu dituzu; 2. Batxilergoan lehena Ilustrazioaren baitan sortzen ikusiko duzu."},
-      {"k":"hf-beauvoir","n":26,"tit":"Feminismo garaikidea: Simone de Beauvoir","txt":"1. Batxilergoan feminismoa eta genero-ikuspegia aztertu dituzu; 2. Batxilergoan Simone de Beauvoir eta Judith Butler irakurriko dituzu."},
-      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"1. Batxilergoan Marxen kritika gizarte kapitalistari irakurri duzu; 2. Batxilergoan susmoaren maisu bat izango da."}
+      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"Zergatik den gizakia «animalia politikoa», eta nola sortu zuten Platonek eta Aristotelesek filosofia politikoa."},
+      {"k":"hf-contrato","n":16,"tit":"Gizartearen eta boterearen jatorria: Machiavelli eta gizarte-kontratua","txt":"Estatua, komunitate naturalaren aurrean itun gisa ulertuta, Hobbesen, Lockeren eta Rousseauren testuetan."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Platonen hiri justua eta hura sostengatzen duen Ideien teoria."},
+      {"k":"hf-capitalismo","n":22,"tit":"Kapitalismoaren kritika: Marxetik Rawlsera","txt":"Gizarte justua, ezjakintasunaren beloaren atzean: Rawlsek kapitalismoaren kritikari erantzuten dio."},
+      {"k":"hf-utilitarismo","n":17,"tit":"Utilitarismoa eta liberalismoa: kapitalismoaren oinarriak","txt":"Liberalismoa eta sozialismoa: liberalismoaren oinarri filosofikoak eta haren kritika."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Gaurko erronkak, XXI. mendeko filosofoekin pentsatuta."},
+      {"k":"hf-ilustracion","n":18,"tit":"Proiektu ilustratua: arrazoiaren indarra eta mugak","txt":"Feminismoaren olatuak: lehena Ilustrazioaren barruan sortzen da."},
+      {"k":"hf-beauvoir","n":26,"tit":"Feminismo garaikidea: Simone de Beauvoir","txt":"Feminismoa eta genero-ikuspegia, Simone de Beauvoirrekin eta Judith Butlerrekin."},
+      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"Gizarte kapitalistaren kritika: Marx, susmoaren maisuetako bat."}
     ],
     "hf-contrato": [
-      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"1. Batxilergoan itunarenideia ikusi zenuen jada; hemen kontraktualista bakoitzak berea defendatzen du, testu batetik bestera."}
+      {"k":"fil-t6","n":6,"tit":"Bizitza gizartean (Filosofia politikoa)","txt":"Itunaren ideia; hemen kontraktualista bakoitzak berea defendatzen du, testuz testu."}
     ],
     "fil-t7": [
-      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"1. Batxilergoan pitagorikoek edertasuna zenbakiaren eta proportzioaren bidez azaltzen zutela ikusi duzu."},
-      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"1. Batxilergoan edertasunaren kontzepzio objektiboa greziarrengan ikusi duzu."},
-      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"1. Batxilergoan Humek gustuaren subjektibotasuna eta kritikoaren irizpidea uztartzen dituela ikusi duzu."},
-      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"1. Batxilergoan Kantek gustua norberaren lehentasun hutsarengatik bereizten duela ikusi duzu."},
-      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"1. Batxilergoan artea definitzea zaila dela ikusi duzu, lanen aniztasuna dela eta."},
-      {"k":"hf-etica","n":8,"tit":"Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia","txt":"1. Batxilergoan arteak emozioak eta balioak hezi edo araztu ditzakeela ikusi duzu."},
-      {"k":"hf-capitalismo","n":22,"tit":"Kapitalismoaren kritika: Marxetik Rawlsera","txt":"1. Batxilergoan arteak konpromisoa har dezakeela edo autonomia aldarrika dezakeela ikusi duzu."},
-      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"1. Batxilergoan artea ez dela errugabea eta interesen zerbitzura egon daitekeela ikusi duzu."},
-      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"1. Batxilergoan arteak dimentsio politiko bat duela ikusi duzu."},
-      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche eta postmodernitatea: Habermas hausleeen aurrean","txt":"1. Batxilergoan arte garaikideak ziurtasun klasikoekin hausten duela ikusi duzu."},
-      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"1. Batxilergoan estetika garaikidea batez ere ikus-entzunezkoa dela ikusi duzu."}
+      {"k":"hf-preso","n":4,"tit":"Errealitatearen arazoa presokratikoengan","txt":"Pitagorikoek zenbakiaren eta proportzioaren bidez azaltzen zuten edertasuna."},
+      {"k":"hf-platon","n":6,"tit":"Platon: Ideien teoria eta Errepublika","txt":"Edertasunaren ikuskera objektiboa greziarrengan."},
+      {"k":"hf-racionalismo","n":14,"tit":"Arrazionalismoa eta enpirismoa: Descartes eta Hume","txt":"Humek gustuaren subjektibotasuna eta kritikariaren irizpidea uztartzen ditu."},
+      {"k":"hf-kant","n":19,"tit":"Kanten filosofia kritikoa eta metafisikaren arazoa","txt":"Kantek gustua eta norberaren lehentasun hutsa bereizten ditu."},
+      {"k":"hf-analitica","n":24,"tit":"Filosofia analitikoa: Wittgenstein eta bihurgune linguistikoa","txt":"Artea definitzea zaila da, obren aniztasunagatik."},
+      {"k":"hf-etica","n":8,"tit":"Etika klasikoa: intelektualismoa, bertuteak eta eudaimonia","txt":"Arteak emozioak eta balioak hezi edo araztu ditzake."},
+      {"k":"hf-capitalismo","n":22,"tit":"Kapitalismoaren kritika: Marxetik Rawlsera","txt":"Arteak konpromisoa har dezake, edo autonomia aldarrikatu."},
+      {"k":"hf-sospecha","n":21,"tit":"Susmoaren filosofoak: Marx, Nietzsche eta Freud","txt":"Artea ez da errugabea, eta interesen zerbitzura egon daiteke."},
+      {"k":"hf-politica","n":9,"tit":"Politika klasikoa: Platon eta Aristoteles","txt":"Arteak dimentsio politikoa du."},
+      {"k":"hf-posmodernidad","n":23,"tit":"Nietzsche eta postmodernitatea: Habermas hausleeen aurrean","txt":"Arte garaikideak ziurtasun klasikoekin hausten du."},
+      {"k":"hf-siglo21","n":27,"tit":"Gaur egungo gizartea: XXI. mendeko erronkak","txt":"Estetika garaikidea ikus-entzunezkoa da batez ere."}
     ]
   };
   var WEB_REPO = { fil: "aula-de-filosofia-web", hf: "historia-filosofia-web" };
@@ -664,12 +664,21 @@
      dicen a cuál van, «(en la web de 2.º)», sin estilos nuevos. */
   function marcarOtraWeb(root){
     if (!root) return;
+    var liso = function(s){ return String(s).replace(/\s+/g, " ").toLowerCase(); }, cajas = [], textos = [];
     root.querySelectorAll('a[href^="#"]').forEach(function(a){
       if (a.dataset.otraWeb) return;
       var dir = a.getAttribute("href").slice(1), otra = otraWebDe(dir); if (!otra) return;
       a.dataset.otraWeb = otra;
       a.setAttribute("href", urlOtraWeb(otra, dir)); a.target = "_blank"; a.rel = "noopener";
-      a.insertAdjacentText("afterend", " " + t(otra === "hf" ? "otraWebHf" : "otraWebFil"));
+      /* si el párrafo ya lo dice («está en la web de 2.º, en…»), no se repite. En neerlandés la etiqueta tiene dos partes
+         («…, in het Engels»): solo se quita la que ya está dicha. */
+      var caja = a.closest("p,li,td,blockquote"), i = cajas.indexOf(caja);
+      if (caja && i < 0){ i = cajas.push(caja) - 1; textos.push(liso(caja.textContent)); }
+      var rot = t(otra === "hf" ? "otraWebHf" : "otraWebFil").replace(/^\(|\)$/g, "").split(", ")
+        .filter(function(x){ return !caja || textos[i].indexOf(liso(x)) < 0; });
+      if (!rot.length) return;
+      a.insertAdjacentText("afterend", " (" + rot.join(", ") + ")");
+      if (caja) textos[i] += " " + liso(rot.join(", "));   // varios enlaces en un párrafo: se dice una vez
     });
   }
   /* (01-11) los enlaces que no se han marcado al pintar (otras vistas) también se abren en la otra web publicada,
@@ -908,7 +917,7 @@
     var T = coll("THEORY"), ks = temasDe(subject, true), C = G("CURSO");
     if (!ks.length && subject === "ipc" && Array.isArray(C) && view("clases")){   // 2.º ESO en castellano: las unidades de «Clases»
       return '<div class="sec-head"><h2 class="sec">' + esc(t("unidades")) + '</h2></div><ol class="itin-temas" style="--c:var(--ipc)">' + C.filter(function(u){ return u.sesiones && u.sesiones.length; }).map(function(u){
-        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-n">' + esc(t("unidad", { n: u.unidad })) + '</span><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
+        return '<li><button type="button" data-igo="clases" data-iarg="' + esc(sid(u.sesiones[0].n)) + '"><span class="temas-t">' + esc(strip(String(u.titulo).replace(/\*\*/g, ""))) + '</span></button></li>';
       }).join("") + '</ol>';
     }
     if (!ks.length) return "";
@@ -947,7 +956,7 @@
              presocráticos; «Filosofía · Tema 5», helenismo) va sangrado bajo su tema y NO repite la ficha «Tema N» */
           var declaraN = extra && !anexo && temaNum(T[k]) != null;
           var li = '<li' + (extra ? ' class="temas-extra"' : '') + ga + '><button type="button" data-igo="teoria" data-iarg="' + esc(k) + '">' +
-            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + (anexo && T[k].clase ? '<span class="temas-anexo">Klasean</span>' : '') + '</button></li>';
+            (T[k].sigla ? '<span class="temas-n">' + esc(T[k].sigla) + '</span>' : typeof n === "number" && !anexo && !declaraN ? '<span class="temas-n">' + esc(t("tema", { n: n })) + '</span>' : '') + '<span class="temas-t">' + esc(anexo ? strip(T[k].title).replace(/^[^\s-]+ - /, "") : strip(T[k].title)) + (subject === "hf" && !anexo && typeof impBadge === "function" ? ' ' + impBadge("tema", typeof n === "number" && !T[k].sigla ? n : k) : '') + '</span>' + (subject === "hf" && PAU_TEMAS[n] ? '<span class="temas-pau">' + esc(t("pauBadge")) + '</span>' : '') + '</button></li>';
           if (anexo) exp.push(li);
           else { if (!extra) { flush(); nTemas++; } out += li; }
         });

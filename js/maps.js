@@ -3,7 +3,7 @@ const MAPS = {
  "map-ipc-critico": {
   "subject": "ipc",
   "tema": "Pentsamendu kritikoa · DBH 2",
-  "title": "Pentsamendu kritikoa: ikasturtearen mapa",
+  "title": "Pentsamendu kritikoa: mapa",
   "md": "# Pentsamendu kritikoa\n## Norberak pentsatzea\n- **Filosofia**: **galderak** egitea eta oinarria bilatzea\n- **Gogoeta**: ezer ez jotzea jakintzat\n- **Elkarrizketa filosofikoa**: besteekin **batera** pentsatzea, ez haien aurka\n## Argudiatzea\n- **Premisak** → **ondorioa**, **inferentzia** on batek lotuak\n- Argudio ona: premisa **egiazkoak** + **ondorioztatzen** den ondorioa\n- Iritzia ≠ argudioa: **arrazoiak** eman behar dira\n### Falaziak (arrazoitzeko tranpak)\n- **Ad hominem** — pertsonari erasotzea, ez ideiari\n- **Lastozko gizona** — besteak dioena deformatzea\n- **Ad populum** — «denek diote, beraz egia da»\n- **Autoritatea** — «ospetsu / influencer batek esan zuen»\n- **Kausa faltsua** — «ondoren gertatu zen, beraz hark eragin zuen»\n- **Dilema faltsua** — bi aukera soilik aurkeztea\n- **Beldurra eta pena** — emozioak arrazoien ordez\n## Komunikabideak eta manipulazioa\n- **Gezurrak eta fake news**: albiste itxura duten gezurrak\n- **Egiaztatzea**: iturria, frogak, alderatzea\n### Publizitatea\n- **Emozioak** eta **nortasuna** saltzen ditu, ez produktuak\n- **FOMO**, idealizazioa, influencerrak, errepikapena\n- Hizkuntza **pseudozientifikoa**, hiperbolea, konparazio faltsua\n## Kontsumoa eta zoriontasuna\n- **Kontsumo-gizartea**: etengabe erostea, zaharkitzea\n- **Beharra vs desira** · **Edukitzea vs izatea**\n- Erosteak **zoriontsu egiten al gaitu**?\n## Proiektuak\n- **Albiste faltsu** bat idaztea falaziekin (eta haiek harrapatzea)\n- **Komikia** eta **film laburra**"
  },
  "map-ipc-falacias": {
