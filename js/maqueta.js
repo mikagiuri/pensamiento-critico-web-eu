@@ -1382,7 +1382,7 @@ const MAQUETA = {
   "src": "media/galeria/meatzariak.jpg",
   "t": "Langile-mugimendua (Marx)",
   "alt": "XIX. mendeko meategi edo industria batean lanean ari diren langileak",
-  "pie": "Marxek abiapuntu gisa hartzen duen proletariatu industrialaren ustiaketa testuinguruan kokatzen du."
+  "pie": "Marxek abiapuntu gisa hartzen duen proletariotza industrialaren ustiaketa testuinguruan kokatzen du."
  },
  "hf-capitalismo-13": {
   "tipo": "esquema",

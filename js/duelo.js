@@ -532,7 +532,7 @@ const DUELO_TEMAS = [
     "q": "Mesprezua ez da argumentu bat. Zer huts egiten du bereizketak, zehazki?"
    },
    {
-    "t": "«Zu, ‘pentsatzen dut, beraz banaiz’ delakoaren atzean ezkutatzen zarena, ez zara ausartzen gorputzari aurrez aurre begiratzen.»",
+    "t": "«Zu, ‘pentsatzen dut; beraz, banaiz’ delakoaren atzean ezkutatzen zarena, ez zara ausartzen gorputzari aurrez aurre begiratzen.»",
     "nombre": "ziri pertsonala",
     "schop": "ad hominem",
     "q": "Nire izaerak ez du erabakitzen gogoa eta gorputza bereiziak diren ala ez."
