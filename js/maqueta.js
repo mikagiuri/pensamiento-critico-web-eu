@@ -1542,7 +1542,7 @@ const MAQUETA = {
  "hf-beauvoir-9": {
   "tipo": "crono",
   "id": "C9-KRO-01",
-  "pie": "Kronogramak feminismoa olatuekin eta mugarriekin duen mugimendu sozial gisa erakusten du, ez egileen zerrenda gisa."
+  "pie": "Kronogramak feminismoa olatuak dituen mugimendu sozial gisa erakusten du, ez egileen zerrenda gisa."
  },
  "hf-beauvoir-22": {
   "tipo": "esquema",

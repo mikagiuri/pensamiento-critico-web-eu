@@ -18,9 +18,9 @@ const PAU_GRUPOS = [
     ["guia-modelos-ej1", "Ebatzia"]], mas: ["comentario", "egile bakoitzaren adibide ebatziak"] },
   { t: "2. ariketa · Disertazioa", d: "3 puntu: alde, aurka eta zure iritzia.", g: [
     ["guia-disertacion", "Metodoa"], ["guia-modelos-dis", "Ebatzia"]], mas: ["disertaciones", "gida bat egile bakoitzeko eta dilemak"] },
-  { t: "3. ariketa · Filosofiaren Historia berriz pentsatzen", d: "3 puntu: Filosofiaren Historiako gai bat azaltzea.", g: [
+  { t: "3. ariketa · Filosofiaren Historia berraztertzen", d: "3 puntu: Filosofiaren Historiako gai bat azaltzea.", g: [
     ["ejercicio3", "Zer eskatzen duten"], ["guia-tema", "Metodoa"], ["comparativas-temas", "Gaikako errepasoa"], ["guia-modelos-ej3", "Ebatzia"]] },
-  { t: "Bost irakurgaiak", d: "Zer testu-atal sartzen diren eta nondik datozen aipuak.", g: [
+  { t: "Bost irakurgaiak", d: "Zer testu-zati atera diren eta nondik datozen aipuak.", g: [
     ["guia-fragmentos", "Testu-atalak"], ["guia-bibliografia", "Iturriak"]], mas: ["lecturas", "testu osoak, beren gidarekin"] },
   { t: "Praktikatu: simulakroak", d: "Azterketa osoak, 2026ko formatuan.", g: [
     ["simulacros-intro", "Nola erabili"], ["simulacro1", "Simulakroa"], ["simulacro2", "Simulakroa"], ["simulacro3", "Simulakroa"], ["simulacro4", "Simulakroa"]] }
