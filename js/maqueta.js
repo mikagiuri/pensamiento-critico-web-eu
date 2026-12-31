@@ -202,7 +202,7 @@ const MAQUETA = {
   "src": "media/retratos/museo/popper.jpg",
   "t": "Karl Popper",
   "alt": "Karl Popperren argazkia, austriar-britainiar filosofoa, betaurrekoekin eta adierazpen kontzentratuarekin.",
-  "pie": "Paragrafo honetan azaltzen den faltsagarritasunaren filosofoaren aurpegia ematen du, zientzia ez dena bereizten duen irizpide gisa."
+  "pie": "Paragrafo honetan azaltzen den ezeztagarritasunaren* filosofoaren aurpegia ematen du, zientzia ez dena bereizten duen irizpide gisa."
  },
  "fil-t3-69": {
   "tipo": "esquema",
@@ -1492,7 +1492,7 @@ const MAQUETA = {
   "src": "media/retratos/museo/popper.jpg",
   "t": "Karl Popper",
   "alt": "Karl Popperren erretratua",
-  "pie": "Egiaztapenaren aurrean gezurtatzea proposatzen duen egilea identifikatzen du."
+  "pie": "Egiaztapenaren aurrean ezeztagarritasuna* proposatzen duen egilea identifikatzen du."
  },
  "hf-analitica-55": {
   "tipo": "img",
