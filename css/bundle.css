@@ -355,6 +355,17 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0 60px;colo
       linear-gradient(to right,color-mix(in srgb,var(--ink) 28%,transparent),transparent) left/16px 100% no-repeat scroll,
       linear-gradient(to left,color-mix(in srgb,var(--ink) 28%,transparent),transparent) right/16px 100% no-repeat scroll}
 }
+/* (30-12-2026) tablas anchas como fichas en el móvil (theoryview.js, TABLAS_FICHA): como en «Clases» (.cl-tabla) */
+@media (max-width:600px){
+  .theory table.tabla-ficha{overflow:visible;background:none}
+  .theory .tabla-ficha tbody,.theory .tabla-ficha tr,.theory .tabla-ficha td{display:block}
+  .theory .tabla-ficha thead{position:absolute;inset-inline-start:-9999px}
+  .theory .tabla-ficha tr{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:6px 0;background:var(--surface)}
+  .theory .tabla-ficha td{border:0;padding:5px 12px}
+  .theory .tabla-ficha td::before{content:attr(data-h);display:block;font:600 .75rem/1.3 var(--sans);color:var(--muted);margin-bottom:2px}
+  .theory .tabla-ficha tbody td:first-child{color:var(--ink);font-size:1.02rem}
+  .theory .tabla-ficha td:first-child::before{display:none}
+}
 .theory table.etapas{display:table;width:100%;min-width:620px;margin:0}
 .theory table.etapas td,.theory table.etapas th{font-size:.9rem;vertical-align:top}
 .theory table.etapas tbody td:first-child{color:var(--ink);font-weight:400}

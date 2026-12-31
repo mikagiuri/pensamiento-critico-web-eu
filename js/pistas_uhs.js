@@ -236,7 +236,7 @@ const PISTAS = [
    },
    {
     "fase": "4. falazia · Gehiengoari deia",
-    "etiqueta": "Gehiengoarengana jo",
+    "etiqueta": "Gehiengoari deia",
     "pregunta": "Zertan datza gehiengoari deiaren falazia?",
     "pistas": [
      "Gogoratu: falazia batean, konbentzitzen duena ez dira arrazoi onak.",

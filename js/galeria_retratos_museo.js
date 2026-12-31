@@ -4,12 +4,12 @@
    de la teoría pasan ahora a la Galería, en el grupo «Retrato · museo», sin duplicar lo ya existente.
    Bloque por época, como galeria_retratos2.js. */
 const RETRATOS_BLOQUE = {
-  "Sokrates": "A", "Platon": "A", "Aristoteles": "A", "Hipatia de Alejandría": "A", "Aspasia": "A", "Alcibíades": "A",
-  "Alejandro Magno": "A", "Diógenes": "A", "Epikuro": "A", "Seneka": "A", "Marco Aurelio": "A",
-  "La Escuela de Atenas": "A", "La muerte de Sócrates": "A", "La Academia de Platón": "A", "La alegoría de la caverna": "A", "El oráculo de Delfos": "A",
+  "Sokrates": "A", "Platon": "A", "Aristoteles": "A", "Hipatia Alexandriakoa": "A", "Aspasia": "A", "Altzibiades": "A",
+  "Alexandro Handia": "A", "Diogenes": "A", "Epikuro": "A", "Seneka": "A", "Marko Aurelio": "A",
+  "Atenasko Eskola": "A", "Sokratesen heriotza": "A", "Platonen Akademia": "A", "Kobazuloaren alegoria": "A", "Delfosko orakulua": "A",
   "Agustin Hiponakoa": "B", "Tomas Akinokoa": "B", "Averroes": "B", "Descartes": "B", "Spinoza": "B", "John Locke": "B",
   "David Hume": "B", "Rousseau": "B", "Kant": "B", "Hegel": "B", "Karl Marx": "B", "Nietzsche": "B", "Schopenhauer": "B",
-  "John Stuart Mill": "B", "Nicolás Copérnico": "B", "Galileo Galilei": "B", "Isaac Newton": "B", "Charles Darwin": "B",
+  "John Stuart Mill": "B", "Nikolas Koperniko": "B", "Galileo Galilei": "B", "Isaac Newton": "B", "Charles Darwin": "B",
   "Mary Wollstonecraft": "B", "Olympe de Gouges": "B", "Marie Curie": "B", "Rosalind Franklin": "B",
   "Simone de Beauvoir": "C", "Hannah Arendt": "C", "Ortega y Gasset": "C", "María Zambrano": "C", "Wittgenstein": "C",
   "Ernst Cassirer": "C", "Karl Popper": "C", "Thomas Kuhn": "C", "Albert Einstein": "C", "William James": "C", "John Dewey": "C"
@@ -25,9 +25,9 @@ try {
       GALERIA.push({
         f: r.file,
         t: nom,
-        pie: [r.title, (r.artist && r.artist !== "Desconocido" && r.artist !== "Unknown author") ? r.artist : "", r.license, "Wikimedia Commons"].filter(Boolean).join(" · "),
+        pie: [r.title, (r.artist && r.artist !== "Ezezaguna" && r.artist !== "Unknown author") ? r.artist : "", r.license, "Wikimedia Commons"].filter(Boolean).join(" · "),
         bloque: RETRATOS_BLOQUE[nom] || "B",
-        unidad: "Retrato · museo (dominio público)",
+        unidad: "Erretratua · museoa (jabari publikoa)",
         ia: false
       });
     });

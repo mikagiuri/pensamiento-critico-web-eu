@@ -1141,7 +1141,7 @@ const MAQUETA = {
  "hf-contrato-10": {
   "tipo": "esquema",
   "id": "ds-B6",
-  "pie": "Kontratu sozialaren hiru irteerak antolatzen ditu: Hobbes, Locke eta Rousseau."
+  "pie": "Gizarte-kontratuaren hiru irteerak antolatzen ditu: Hobbes, Locke eta Rousseau."
  },
  "hf-contrato-22": {
   "tipo": "img",
@@ -1155,13 +1155,13 @@ const MAQUETA = {
   "src": "media/retratos/museo/rousseau.jpg",
   "t": "Rousseau",
   "alt": "Jean-Jacques Rousseauren erretratua",
-  "pie": "Borondante orokorraren eta kontratu sozialaren egilea aurkezten du."
+  "pie": "Borondante orokorraren eta gizarte-kontratuaren egilea aurkezten du."
  },
  "hf-contrato-30": {
   "tipo": "img",
   "src": "media/galeria/b6_kontratu_soziala_tile_01.jpg",
   "t": "Rousseau: gizarte-kontratua",
-  "alt": "Rousseauren kontratu sozialari buruzko ilustrazioa",
+  "alt": "Rousseauren gizarte-kontratuari buruzko ilustrazioa",
   "pie": "Rousseauren subiranotasun popularraren eta parte-hartze zuzenaren proposamena erakusten du."
  },
  "hf-contrato-38": {
@@ -1229,7 +1229,7 @@ const MAQUETA = {
   "tipo": "img",
   "src": "media/galeria/b6_kontratu_soziala_tile_01.jpg",
   "t": "Rousseau: gizarte-kontratua",
-  "alt": "Kontratu sozialaren eta subiranotasun popularraren irudikapena",
+  "alt": "Gizarte-kontratuaren eta subiranotasun popularraren irudikapena",
   "pie": "Absolutismoarekiko haustura eta itun eta eskubideetan oinarritutako ordena politikoaren ideia irudikatzen du."
  },
  "hf-ilustracion-33": {
@@ -1244,7 +1244,7 @@ const MAQUETA = {
   "src": "media/retratos/museo/wollstonecraft.jpg",
   "t": "Mary Wollstonecraft",
   "alt": "Mary Wollstonecrafte-en erretratua",
-  "pie": "Emakumeen menpekotasuna kulturala dela, ez naturala, argudiatu zuen egilea identifikatzen du."
+  "pie": "Emakumeen mendekotasuna kulturala dela, ez naturala, argudiatu zuen egilea identifikatzen du."
  },
  "hf-ilustracion-50": {
   "tipo": "img",

@@ -1,7 +1,7 @@
 // Generado por web_i18n/i18n_rebuild.js (eu) a partir de web/js/logica_pca.js. No editar a mano: editar la memoria tm/eu.json y regenerar.
 const JUEGO_SUCIO = {
  "intro": "Arthur Schopenhauer (1788-1860) filosofo alemaniar bat izan zen, gogo txarreko fama zuena: begira iezaiozu ileari. 1830 inguruan liburuxka bat idatzi zuen, <em>Arrazoia izatearen artea</em>, 38 «estratagemarekin»: eztabaida bat irabazteko trikimailuak, arrazoirik ez izan arren. Ez zuen idatzi guk tranpak egin genitzan: haiek ezagutu behar direla zioen, guri egin ez diezazkiguten. Hemen dituzu 25.",
- "pista": "Irudiak domeinu publikoko karikatura eta koadro zaharrak dira, batez ere Honoré Daumierrenak, bere garaiko abokatuez barre egin zuena. Askotan, txistea pertsonaiek esaten dutenean dago: irakurri oina. Begiratu beti tranpa egiten duenak zer bilatzen duen: ez du jakin nahi nork duen arrazoia, irabazi nahi du.",
+ "pista": "Irudiak jabari publikoko karikatura eta koadro zaharrak dira, batez ere Honoré Daumierrenak, bere garaiko abokatuez barre egin zuena. Askotan, txistea pertsonaiek esaten dutenean dago: irakurri oina. Begiratu beti tranpa egiten duenak zer bilatzen duen: ez du jakin nahi nork duen arrazoia, irabazi nahi du.",
  "retrato": "Arthur Schopenhauer, Johann Schäferrek 1859an argazkiatua.",
  "estratagemas": [
   {

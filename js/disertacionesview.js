@@ -4,7 +4,7 @@
 let disertKey = Object.keys(DISERTACIONES)[0];
 let disertTipo = "guia";  /* tipo concreto por defecto, nunca «Todas» */
 
-const DISERT_TIPOS = { guia: "Nola egiten den", modelo: "Ereduak", comparativa: "Konparatiboak", temas: "Temas para practicar" };
+const DISERT_TIPOS = { guia: "Nola egiten den", modelo: "Ereduak", comparativa: "Konparatiboak", temas: "Praktikatzeko gaiak" };
 
 function renderDisertFilter(){
   const box = document.getElementById("disertfilter");

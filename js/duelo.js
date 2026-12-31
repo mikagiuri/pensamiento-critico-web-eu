@@ -522,7 +522,7 @@ const DUELO_TEMAS = [
    "hf"
   ],
   "claim": "Descartesen dualismoa: gogoa eta gorputza bi substantzia dira ala bakarra?",
-  "cpuLado": "Ordenagailua da monista (Spinoza, La Mettrie): substantzia bakarra dago; arima bereizi bat soberan.",
+  "cpuLado": "Ordenagailua da monista (Spinoza, La Mettrie): substantzia bakarra dago; arima bereizi bat sobran.",
   "tuLado": "Descartes zara: gogoa pentsatzen duen gauza bat da, gorputz hedatuaz errealki bereizia.",
   "estrat": [
    {
@@ -1087,7 +1087,7 @@ const DUELO_TEMAS = [
     "peso": 2
    },
    {
-    "t": "Zure ustez, gizakia bera bakarrik salbatzen da, bere indarrez, eta Jainkoaren grazia soberan dago.",
+    "t": "Zure ustez, gizakia bera bakarrik salbatzen da, bere indarrez, eta Jainkoaren grazia sobran dago.",
     "f": "deformar",
     "peso": 3
    },
@@ -1948,7 +1948,7 @@ const DUELO_TEMAS = [
     "f": null
    },
    {
-    "t": "Idazteunak Aitak bidalitako eta hari esaneko den Semea erakusten du: dioen bezala irakurrita, menpekotasuna irakasten du.",
+    "t": "Idazteunak Aitak bidalitako eta hari esaneko den Semea erakusten du: dioen bezala irakurrita, mendekotasuna irakasten du.",
     "f": null
    },
    {

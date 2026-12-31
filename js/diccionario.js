@@ -146,7 +146,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "ipc",
-  "t": "Gehiengoarengana jo",
+  "t": "Gehiengoari deia",
   "id": "g-ipc-apelacion-a-la-mayoria",
   "area": "Falaziak",
   "tema": "Pentsamendu kritikoa · Falaziak",
@@ -272,7 +272,7 @@ const DICCIONARIO = [
  },
  {
   "subject": "ipc",
-  "t": "Gezurra (fake news)",
+  "t": "Buloa (fake news)",
   "id": "g-ipc-bulo",
   "area": "Hedabideak eta sareak",
   "tema": "Pentsamendu kritikoa · Hedabideak eta sareak",
@@ -699,7 +699,7 @@ const DICCIONARIO_TRAMPAS = {
    "Lastozko gizona"
   ],
   [
-   "Gehiengoarengana jo",
+   "Gehiengoari deia",
    "Autoritateari deia"
   ],
   [
@@ -731,12 +731,12 @@ const DICCIONARIO_TRAMPAS = {
    "Enpatia"
   ],
   [
-   "Gezurra (fake news)",
+   "Buloa (fake news)",
    "Clickbait-a"
   ],
   [
    "Egia-ostea",
-   "Gezurra (fake news)"
+   "Buloa (fake news)"
   ],
   [
    "Aztarna ekologikoa",

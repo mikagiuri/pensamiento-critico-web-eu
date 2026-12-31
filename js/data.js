@@ -2085,7 +2085,7 @@ const QUIZZES = {
      "Lastozko gizona",
      "Ad hominem",
      "Dilema faltsua",
-     "Gehiengoarengana jo"
+     "Gehiengoari deia"
     ],
     "a": 1,
     "fb": "Ez die beste pertsonaren arrazoiei erantzuten: bera erasotzen du. Hori ad hominem bat da."
@@ -2126,7 +2126,7 @@ const QUIZZES = {
    {
     "q": "Norbaitek bi fantasiazko liburu irakurri ditu eta ez zaizkio gustatu. Ondorioztatzen du: «Fantasiazko liburuak denak aspergarriak dira». Zein falazia egiten du?",
     "o": [
-     "Gehiengoarengana jo",
+     "Gehiengoari deia",
      "Orokorpen presatua",
      "Aldapa irristakorra",
      "Lastozko gizona"
@@ -2148,7 +2148,7 @@ const QUIZZES = {
    {
     "q": "Milioika bisitako bideo batek lau orduz lo egitea nahikoa dela dio. Norbaitek iruzkintzen du: «Hainbeste jendek ikusi badu, egia izango da». Zein falazia da?",
     "o": [
-     "Gehiengoarengana jo",
+     "Gehiengoari deia",
      "Autoritateari deia",
      "Orokorpen presatua",
      "Emozioari deia"
@@ -2170,7 +2170,7 @@ const QUIZZES = {
    {
     "q": "Aktore oso ospetsu batek app bat gomendatzen du sare sozialetan, matematika «ikasten aritu gabe» menderatzeko. Zure lehengusuak dio ona izango dela, bera oso ezaguna delako. Zer falazia da?",
     "o": [
-     "Gehiengoarengana jo",
+     "Gehiengoari deia",
      "Autoritateari deia",
      "Emozioari deia",
      "Lastozko gizona"
@@ -2183,7 +2183,7 @@ const QUIZZES = {
     "o": [
      "Emozioari deia",
      "Aldapa irristakorra",
-     "Gehiengoarengana jo",
+     "Gehiengoari deia",
      "Ad hominem"
     ],
     "a": 0,
@@ -2259,7 +2259,7 @@ const QUIZZES = {
     "q": "Beste institutu bateko mutil bat iritsi da klasera, eta lehen bi egunetan berandu etorri da. Norbaitek dio: «Institutu horretako guztiak berandukariak dira». Zer falazia da?",
     "o": [
      "Ad hominem",
-     "Gehiengoarengana jo",
+     "Gehiengoari deia",
      "Orokorpen presatua",
      "Lastozko gizona"
     ],
@@ -2337,7 +2337,7 @@ const QUIZZES = {
     "o": [
      "Orokorpen presatua",
      "Dilema faltsua",
-     "Gehiengoarengana jo",
+     "Gehiengoari deia",
      "Aldapa irristakorra"
     ],
     "a": 1,
@@ -3564,7 +3564,7 @@ const QUIZZES = {
    {
     "q": "Zer gertatzen da gizateriaren aztarna biogaitasuna baino handiagoa denean?",
     "o": [
-     "Baliabideak soberan daude eta gero erabiltzeko gorde daitezke",
+     "Baliabideak sobran daude eta gero erabiltzeko gorde daitezke",
      "Lurrak baliabide gehiago ekoizten ditu konpentsatzeko",
      "Basoak azkarrago hazten dira berriro",
      "Planetak urtero berritzen duena baino gehiago gastatzen dugu"

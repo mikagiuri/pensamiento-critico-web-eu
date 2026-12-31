@@ -26,7 +26,7 @@ function quizEsFil(){ return typeof SUBJECTS !== "undefined" && !!SUBJECTS.fil &
 /* Clasificador de temas: temas de cada materia (en orden) y tema de cada cuestionario.
    Al añadir un cuestionario a QUIZZES, añadir aquí su clave; si falta, sale en «Otros». */
 const QUIZ_TEMAS = {
-  fil: { T1: "Zer da filosofia?", T2: "Gizakia", T3: "Ezagutza eta egia", M: "La realidad (Metafísica)", T4: "Logika eta argudiaketa", T5: "Etika", T6: "Gizartean bizitzea: politika", T7: "Estetika: zer da artea?" },
+  fil: { T1: "Zer da filosofia?", T2: "Gizakia", T3: "Ezagutza eta egia", M: "Errealitatea (Metafisika)", T4: "Logika eta argudiaketa", T5: "Etika", T6: "Gizartean bizitzea: politika", T7: "Estetika: zer da artea?" },
   hf: { T1: "Historikotasuna eta unibertsaltasuna", T2: "Filosofiaren metodoak", T3: "Mitotik logosera", T4: "Presokratikoak", T5: "Sofistak, Sokrates eta Aspasia", T6: "Platon: Ideiak eta Errepublika", T7: "Antropologia klasikoa", T8: "Etika klasikoa", T9: "Politika klasikoa", T10: "Helenismoa",
     T11: "Erdi Aroko filosofia eta unibertsalak", T12: "Fedea eta arrazoia", T13: "Errenazimentua eta iraultza zientifikoa", T14: "Arrazionalismoa eta enpirismoa", T15: "Dualismoa eta materialismoa", T16: "Gizartea eta boterea: gizarte-kontratua", T17: "Utilitarismoa eta liberalismoa",
     T18: "Ilustrazioa", T19: "Kant: kritika eta metafisika", T20: "Zoriontasunaren eta betebeharraren etikak", T21: "Susmoaren filosofoak", T22: "Kapitalismoaren kritika: Marxengandik Rawlsengana", T23: "Nietzsche eta postmodernitatea", T24: "Filosofia analitikoa", T25: "Existentzialismoa", T26: "Feminismoa", T27: "XXI. mendeko erronkak" },

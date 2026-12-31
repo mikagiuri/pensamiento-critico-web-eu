@@ -6,7 +6,7 @@
 const PAR_N = 6;                 // parejas por ronda
 /* «Cómo se juega» (29-09): una línea al abrir el juego; cadena entera para que la traduzca ui/<lang>.json */
 const PAR_HOWTO = { como: "Nola jokatzen den:", txt: "Sakatu termino bat eta gero bere definizioa (edo alderantziz). Sei bikote txanda bakoitzean, erlojuaren kontra: asmatu jarraian bolada egiteko." };
-const PAR_EPOCAS = { ant: "Antzinakoa", med: "Erdi Arokoa", mod: "Modernoa", ilu: "Ilustrazioa", con: "Garaikidea" };
+const PAR_EPOCAS = { int: "Sarrera", ant: "Antzinakoa", med: "Erdi Arokoa", mod: "Modernoa", ilu: "Ilustrazioa", con: "Garaikidea" };
 /* (12-10) grupo de un término de HF = su época (vía gloTema, como el Diccionario); en 1.º/ESO, el tema. */
 function parEpocaOf(g){
   if (g.subject !== "hf") return null;
@@ -17,8 +17,8 @@ function parEpocaOf(g){
   return ({ A: "ant", B: "medmod", C: "con" })[g.bloque] || null;
 }
 function parGroupOf(g){ return (g.subject === "hf" ? parEpocaOf(g) : (g.tema || "")) || ""; }
-function parGroupName(b){ return PAR_EPOCAS[b] || String(b).replace(/^Pensamiento crítico · /, ""); }
-function parGroupShort(b){ return PAR_EPOCAS[b] || String(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
+function parGroupName(b){ return PAR_EPOCAS[b] || temaVisible(b).replace(/^Pensamiento crítico · /, ""); }
+function parGroupShort(b){ return PAR_EPOCAS[b] || temaVisible(b).replace(/^(Filosofía|Pensamiento crítico) · /, ""); }
 
 const par = { block: null, pairs: [], sel: null, matched: null, errors: 0, score: 0, streak: 0, t0: 0, tick: null };
 
@@ -36,7 +36,7 @@ function parNowStr(){ const d = new Date(), p = n => String(n).padStart(2, "0");
 function parStamp(){ const d = new Date(), p = n => String(n).padStart(2, "0"); return d.getFullYear() + "-" + p(d.getMonth()+1) + "-" + p(d.getDate()) + "-" + p(d.getHours()) + p(d.getMinutes()); }
 function parExportHist(){
   const h = parHistLoad();
-  if (!h.length){ alert("Todavía no hay rondas en el historial que exportar."); return; }
+  if (!h.length){ alert("Oraindik ez dago esportatzeko txandarik historian."); return; }
   const data = { app: "aula-parejas-hist", version: 1, exportado: new Date().toISOString(), rondas: h };
   try{ const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" });
     const url = URL.createObjectURL(blob); const a = document.createElement("a");
@@ -50,16 +50,16 @@ function parImportHistFile(file){
   rd.onload = function(){
     let data; try{ data = JSON.parse(rd.result); }catch(e){ alert("Fitxategia ez da JSON baliozkoa."); return; }
     const arr = Array.isArray(data) ? data : (data && Array.isArray(data.rondas) ? data.rondas : null);
-    if (!arr){ alert("El archivo no contiene rondas de Parejas."); return; }
+    if (!arr){ alert("Fitxategiak ez du Bikoteak jokoko txandarik."); return; }
     const valid = arr.filter(r => r && typeof r === "object" && (typeof r.score === "number" || typeof r.block === "string"));
-    if (!valid.length){ alert("El archivo no contiene ninguna ronda válida."); return; }
+    if (!valid.length){ alert("Fitxategiak ez du txanda baliozkorik."); return; }
     const cur = parHistLoad(); const seen = {}; cur.forEach(r => { if (r && r.ts != null) seen[r.ts] = true; });
     const nuevos = valid.filter(r => r.ts == null || !seen[r.ts]);
-    if (!nuevos.length){ alert("Esas rondas ya estaban en este equipo. No se ha añadido ninguna."); return; }
+    if (!nuevos.length){ alert("Txanda horiek ordenagailu honetan zeuden jada. Ez da bat ere gehitu."); return; }
     let merged = cur.concat(nuevos); merged.sort((a, b) => (b.ts || 0) - (a.ts || 0));
     while (merged.length > PAR_HIST_MAX) merged.pop();
     store.set(PAR_HIST_KEY, merged);
-    alert("Importadas " + nuevos.length + " ronda(s). Se conservan las " + PAR_HIST_MAX + " más recientes.");
+    alert("Inportatuak: " + nuevos.length + " txanda. " + PAR_HIST_MAX + " berrienak gordetzen dira.");
     renderParStart();
   };
   rd.onerror = function(){ alert("Ezin izan da fitxategia irakurri."); };
@@ -71,7 +71,7 @@ const PAR_BEST_KEY = "aula-parejas-best";
 function parBestLoad(){ const m = store.get(PAR_BEST_KEY, {}); return (m && typeof m === "object") ? m : {}; }
 function parExportBest(){
   const m = parBestLoad();
-  if (!Object.keys(m).length){ alert("Todavía no tienes ninguna mejor marca que exportar."); return; }
+  if (!Object.keys(m).length){ alert("Oraindik ez duzu esportatzeko marka onenik."); return; }
   const data = { app: "aula-parejas", version: 1, exportado: new Date().toISOString(), marcas: m };
   try{ const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" });
     const url = URL.createObjectURL(blob); const a = document.createElement("a");
@@ -87,12 +87,12 @@ function parImportBestFile(file){
     let data; try{ data = JSON.parse(rd.result); }catch(e){ alert("Fitxategia ez da JSON baliozkoa."); return; }
     const m = data && data.marcas && typeof data.marcas === "object" ? data.marcas
             : (data && typeof data === "object" && !Array.isArray(data) ? data : null);
-    if (!m){ alert("El archivo no contiene marcas de Parejas."); return; }
+    if (!m){ alert("Fitxategiak ez du Bikoteak jokoko markarik."); return; }
     const cur = parBestLoad(); let mejoradas = 0;
     Object.keys(m).forEach(b => { const v = Number(m[b]); if (isFinite(v) && v > (cur[b] || 0)){ cur[b] = v; mejoradas++; } });
-    if (!mejoradas){ alert("Las marcas del archivo no superan a las de este equipo. No se ha cambiado nada."); return; }
+    if (!mejoradas){ alert("Fitxategiko markek ez dituzte ordenagailu honetakoak gainditzen. Ez da ezer aldatu."); return; }
     store.set(PAR_BEST_KEY, cur);
-    alert("Actualizadas " + mejoradas + " marca(s) con las del archivo.");
+    alert("Fitxategikoekin eguneratutako markak: " + mejoradas + ".");
     renderParStart();
   };
   rd.onerror = function(){ alert("Ezin izan da fitxategia irakurri."); };
@@ -108,13 +108,13 @@ function renderParStart(){
   if (!present.includes(par.block)) par.block = present[0];
   const picks = present.map(b => '<button class="pbtn" data-pblock="' + b + '" aria-pressed="' + (b === par.block) + '">' + escPar(parGroupName(b)) + '</button>').join("");
   const best = parBestLoad(); const anyBest = present.some(b => best[b]);
-  const bestItems = present.map(b => '<span class="par-best-item">' + escPar(parGroupShort(b)) + ' <b>' + (best[b] ? best[b] + ' pts' : '—') + '</b></span>').join("");
+  const bestItems = present.map(b => '<span class="par-best-item">' + escPar(parGroupShort(b)) + ' <b>' + (best[b] ? best[b] + ' puntu' : '—') + '</b></span>').join("");
   const bestPanel = '<div class="par-best">' +
-    '<div class="par-best-top"><span class="par-best-h">🏅 Mejores marcas</span>' +
+    '<div class="par-best-top"><span class="par-best-h">🏅 Marka onenak</span>' +
       '<span class="par-best-io">' +
-        (anyBest ? '<button class="btn2" id="parExport" title="Descarga tus mejores marcas en un archivo JSON para guardarlas o llevarlas a otro equipo">⬆️ Exportar</button>' : '') +
-        '<button class="btn2" id="parImport" title="Carga marcas desde un archivo JSON exportado (solo sustituyen a las tuyas si son mejores)">⬇️ Importar</button>' +
-        (anyBest ? '<button class="btn2" id="parClear" title="Borra las mejores marcas guardadas en este navegador (no afecta a los archivos exportados)">🗑️ Borrar</button>' : '') +
+        (anyBest ? '<button class="btn2" id="parExport" title="Deskargatu zure marka onenak JSON fitxategi batean, gordetzeko edo beste ordenagailu batera eramateko">⬆️ Esportatu</button>' : '') +
+        '<button class="btn2" id="parImport" title="Kargatu markak esportatutako JSON fitxategi batetik (hobeak badira bakarrik ordezkatzen dituzte zureak)">⬇️ Inportatu</button>' +
+        (anyBest ? '<button class="btn2" id="parClear" title="Ezabatu nabigatzaile honetan gordetako marka onenak (ez die esportatutako fitxategiei eragiten)">🗑️ Ezabatu</button>' : '') +
       '</span>' +
       '<input type="file" id="parBestFile" accept="application/json,.json" style="display:none">' +
     '</div>' +
@@ -123,26 +123,26 @@ function renderParStart(){
   const hist = parHistLoad();
   const histPanel = hist.length ? (
     '<div class="par-hist">' +
-      '<div class="par-hist-top"><span class="par-hist-h">📜 Últimas rondas</span>' +
+      '<div class="par-hist-top"><span class="par-hist-h">📜 Azken txandak</span>' +
         '<span class="par-best-io">' +
-          '<button class="btn2" id="parHistExport" title="Descarga el historial de rondas en un archivo JSON para guardarlo o llevarlo a otro equipo">⬆️ Exportar</button>' +
-          '<button class="btn2" id="parHistImport" title="Carga rondas desde un archivo JSON exportado (se añaden a las de este equipo, sin borrarlas)">⬇️ Importar</button>' +
-          '<button class="btn2" id="parHistClear" title="Borra el historial de rondas guardado en este navegador">🗑️ Borrar</button>' +
+          '<button class="btn2" id="parHistExport" title="Deskargatu txanden historia JSON fitxategi batean, gordetzeko edo beste ordenagailu batera eramateko">⬆️ Esportatu</button>' +
+          '<button class="btn2" id="parHistImport" title="Kargatu txandak esportatutako JSON fitxategi batetik (ordenagailu honetakoei gehitzen zaizkie, ezabatu gabe)">⬇️ Inportatu</button>' +
+          '<button class="btn2" id="parHistClear" title="Ezabatu nabigatzaile honetan gordetako txanden historia">🗑️ Ezabatu</button>' +
         '</span>' +
         '<input type="file" id="parHistFile" accept="application/json,.json" style="display:none"></div>' +
       '<div class="par-hist-list">' +
         hist.map(r => '<div class="par-hist-item"><span class="par-hist-badge">' + (r.emoji || "🧩") + '</span> ' +
-          '<b>' + escPar((r.blockName || PAR_EPOCAS[r.block] || "Bloque " + (r.block || ""))) + '</b> · ' +
-          '<span class="par-hist-score">' + (r.score || 0) + ' pts</span> · ' +
-          (r.pairs || PAR_N) + ' parejas · ' + (r.errors || 0) + ((r.errors === 1) ? ' error' : ' errores') + ' · ' + (r.secs || 0) + ' s' +
-          (r.record ? ' · 🎉 récord' : '') +
+          '<b>' + escPar((PAR_EPOCAS[r.block] || r.blockName || (r.block || "") + " blokea")) + '</b> · ' +
+          '<span class="par-hist-score">' + (r.score || 0) + ' puntu</span> · ' +
+          (r.pairs || PAR_N) + ' bikote · ' + (r.errors || 0) + ' akats' + ' · ' + (r.secs || 0) + ' s' +
+          (r.record ? ' · 🎉 errekorra' : '') +
           '<span class="par-hist-date">' + escPar(r.date || "") + '</span></div>').join("") +
       '</div></div>'
   ) : '';
   box.innerHTML = '<div class="par-wrap">' +
     '<p class="howto"><span><b>' + PAR_HOWTO.como + '</b> ' + PAR_HOWTO.txt + '</span></p>' +
     '<div class="par-pick"><span class="flabel">' + (present.some(b => PAR_EPOCAS[b]) ? "Aroa" : "Gaia") + '</span>' + picks + '</div>' +
-    '<button class="par-play" id="parPlay"><span>🧩</span><span><b>Jugar</b> · lotu ' + PAR_N + ' termino beren definizioarekin</span></button>' +
+    '<button class="par-play" id="parPlay"><span>🧩</span><span><b>Jokatu</b> · lotu ' + PAR_N + ' termino beren definizioarekin</span></button>' +
     bestPanel + histPanel +
     '</div>';
   box.querySelectorAll("[data-pblock]").forEach(b => b.addEventListener("click", () => { par.block = b.dataset.pblock; renderParStart(); }));
@@ -151,7 +151,7 @@ function renderParStart(){
   const pi = document.getElementById("parImport"), pf = document.getElementById("parBestFile");
   if (pi && pf){ pi.addEventListener("click", () => pf.click()); pf.addEventListener("change", () => { parImportBestFile(pf.files && pf.files[0]); pf.value = ""; }); }
   const pc = document.getElementById("parClear"); if (pc) pc.addEventListener("click", () => { if (confirm("Bikoteak jokoko zure marka onenak ezabatu nahi dituzu?")){ store.set(PAR_BEST_KEY, {}); renderParStart(); } });
-  const ph = document.getElementById("parHistClear"); if (ph) ph.addEventListener("click", () => { if (confirm("¿Borrar el historial de rondas de Parejas?")){ store.set(PAR_HIST_KEY, []); renderParStart(); } });
+  const ph = document.getElementById("parHistClear"); if (ph) ph.addEventListener("click", () => { if (confirm("Bikoteak jokoko txanden historia ezabatu nahi duzu?")){ store.set(PAR_HIST_KEY, []); renderParStart(); } });
   const he = document.getElementById("parHistExport"); if (he) he.addEventListener("click", parExportHist);
   const hi = document.getElementById("parHistImport"), hf = document.getElementById("parHistFile");
   if (hi && hf){ hi.addEventListener("click", () => hf.click()); hf.addEventListener("change", () => { parImportHistFile(hf.files && hf.files[0]); hf.value = ""; }); }
@@ -179,13 +179,13 @@ function renderParRound(){
   box.innerHTML = '<div class="par-wrap">' +
     '<div class="par-hud">' +
       '<span class="stat">Bikoteak <b id="parDone">0</b> / ' + par.pairs.length + '</span>' +
-      '<span class="stat">Errores <b id="parErr">0</b></span>' +
+      '<span class="stat">Akatsak <b id="parErr">0</b></span>' +
       '<span class="stat">⏱ <b id="parTime">0 s</b></span>' +
-      '<span class="par-score" id="parScore" role="status" aria-live="polite">0 pts</span>' +
+      '<span class="par-score" id="parScore" role="status" aria-live="polite">0 puntu</span>' +
     '</div>' +
     '<div class="par-board">' +
-      '<div><div class="par-col-h">Término</div><div class="par-terms">' + terms + '</div></div>' +
-      '<div><div class="par-col-h">Definición</div><div class="par-defs">' + defs + '</div></div>' +
+      '<div><div class="par-col-h">Terminoa</div><div class="par-terms">' + terms + '</div></div>' +
+      '<div><div class="par-col-h">Definizioa</div><div class="par-defs">' + defs + '</div></div>' +
     '</div></div>';
   box.querySelectorAll(".par-item").forEach(el => el.addEventListener("click", () => parClick(el)));
 }
@@ -205,7 +205,7 @@ function parClick(el){
     par.score += gain; par.matched.add(pair);
     [a.el, el].forEach(x => { x.classList.add("matched", "pop"); x.disabled = true; setTimeout(() => x.classList.remove("pop"), 280); });
     document.getElementById("parDone").textContent = par.matched.size;
-    document.getElementById("parScore").textContent = par.score + " pts";
+    document.getElementById("parScore").textContent = par.score + " puntu";
     par.sel = null;
     if (par.matched.size === par.pairs.length) setTimeout(renderParResult, 420);
   } else {
@@ -219,9 +219,9 @@ function parClick(el){
 
 /* ---------- resultado ---------- */
 function parRank(errors){
-  if (errors === 0) return ["🏆", "¡Perfecto, sin fallos!"];
+  if (errors === 0) return ["🏆", "Bikain, akatsik gabe!"];
   if (errors <= 2)  return ["🎓", "Oso ondo"];
-  if (errors <= 5)  return ["🌱", "Bien, a seguir"];
+  if (errors <= 5)  return ["🌱", "Ondo, jarraitu horrela"];
   return ["📚", "Hiztegia errepasatzeko garaia"];
 }
 
@@ -239,10 +239,10 @@ function renderParResult(){
     '<div class="par-badge">' + emoji + '</div>' +
     '<div class="par-rank">' + rank + '</div>' +
     '<div class="par-final">' + par.score + '</div>' +
-    '<p class="par-stats">' + par.pairs.length + ' parejas · ' + par.errors + (par.errors === 1 ? ' error' : ' errores') + ' · ' + secs + ' s' +
-      ' · ' + (record ? '¡nueva mejor marca! 🎉' : 'mejor: ' + Math.max(prev, par.score) + ' pts') + '</p>' +
-    '<div class="par-actions"><button class="btn2 primary" id="parAgain">Otra ronda</button>' +
-      '<button class="btn2" id="parHome">Cambiar bloque</button></div>' +
+    '<p class="par-stats">' + par.pairs.length + ' bikote · ' + par.errors + ' akats' + ' · ' + secs + ' s' +
+      ' · ' + (record ? 'marka berria! 🎉' : 'markarik onena: ' + Math.max(prev, par.score) + ' puntu') + '</p>' +
+    '<div class="par-actions"><button class="btn2 primary" id="parAgain">Beste txanda bat</button>' +
+      '<button class="btn2" id="parHome">Aldatu blokea</button></div>' +
     '</div></div>';
   document.getElementById("parAgain").addEventListener("click", parStart);
   document.getElementById("parHome").addEventListener("click", renderParStart);
