@@ -57,6 +57,9 @@ a{color:var(--accent);text-decoration:none}
 button{font-family:inherit;color:inherit;cursor:pointer}
 .card,.face,.front-t,.back-t{color:var(--ink)}
 :focus-visible{outline:2.5px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+/* (31-12-2026) el título de la vista recibe el foco por código (show, app.js) para que el lector de pantalla anuncie el
+   cambio, pero no es un control: al entrar por una dirección directa el navegador le pintaba el recuadro de foco */
+h1[tabindex="-1"]:focus-visible{outline:none}
 
 .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
 
