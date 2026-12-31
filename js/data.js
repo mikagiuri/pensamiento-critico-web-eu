@@ -49,57 +49,68 @@ const DECKS = {
    [
     "💬",
     "Iritzia",
-    "Norbaitek zerbaiti buruz pentsatzen duena. Gehiago balio du arrazoietan oinarritzen denean eta ez soilik gustuetan."
+    "Norbaitek zerbaiti buruz pentsatzen duena. Gehiago balio du arrazoietan oinarritzen denean eta ez soilik gustuetan.",
+    "#z1pt"
    ],
    [
     "🧩",
     "Argudioa",
-    "Arrazoiekin (premisak) defendatutako baieztapena (ondorioa)."
+    "Arrazoiekin (premisak) defendatutako baieztapena (ondorioa).",
+    "#aabf"
    ],
    [
     "❓",
     "Galdera",
-    "Pentsamenduaren tresna: ikerketa ireki egiten du, itxi beharrean."
+    "Pentsamenduaren tresna: ikerketa ireki egiten du, itxi beharrean.",
+    "#hyc3"
    ],
    [
     "🗣️",
     "Eztabaida",
-    "Jarrerak argudioekin aurrez aurre jartzea ideia bat defendatzeko."
+    "Jarrerak argudioekin aurrez aurre jartzea ideia bat defendatzeko.",
+    "#dk1s"
    ],
    [
     "🤝",
     "Elkarrizketa",
-    "Elkarrekin pentsatzea egiara hurbiltzeko, ez «irabazteko»."
+    "Elkarrekin pentsatzea egiara hurbiltzeko, ez «irabazteko».",
+    "#y3uq"
    ],
    [
     "🔍",
     "Pentsamendu kritikoa",
-    "Ideiak (norberarenak eta besterenak) onartu aurretik aztertzea, arrazoiak eta frogak bilatuz."
+    "Ideiak (norberarenak eta besterenak) onartu aurretik aztertzea, arrazoiak eta frogak bilatuz.",
+    "#6wth"
    ],
    [
     "📏",
     "Irizpidea",
-    "Iritzi bat edo erabaki bat oinarritzen dudan arrazoia edo araua."
+    "Iritzi bat edo erabaki bat oinarritzen dudan arrazoia edo araua.",
+    "#r00e"
    ],
    [
     "🧭",
     "Autonomia",
-    "Norberak pentsatu eta erabakitzea, irizpide propioarekin, masari jarraitu beharrean."
+    "Norberak pentsatu eta erabakitzea, irizpide propioarekin, masari jarraitu beharrean.",
+    "#8bre"
    ],
    [
     "🕊️",
     "Karitate-printzipioa",
-    "Bestearen jarrera bere bertsiorik sendoenean interpretatzea kritikatu aurretik."
+    "Bestearen jarrera bere bertsiorik sendoenean interpretatzea kritikatu aurretik.",
+    "#5dq5"
    ],
    [
     "⚔️",
     "Gatazka",
-    "Interesen edo ideien talka; elkarrizketaren eta negoziazioaren bidez konpon daiteke."
+    "Interesen edo ideien talka; elkarrizketaren eta negoziazioaren bidez konpon daiteke.",
+    "#0m80"
    ],
    [
     "🤲",
     "Negoziazioa",
-    "Akordio bat bilatzea, non aldeek zerbait amore ematen duten zerbait irabazteko."
+    "Akordio bat bilatzea, non aldeek zerbait amore ematen duten zerbait irabazteko.",
+    "#hoqw"
    ]
   ]
  },
@@ -110,52 +121,62 @@ const DECKS = {
    [
     "🙅",
     "Ad hominem",
-    "Pertsonari erasotzea haren argudioari beharrean: «Zer esango duzu zuk, egunero berandu iristen zarena?»."
+    "Pertsonari erasotzea haren argudioari beharrean: «Zer esango duzu zuk, egunero berandu iristen zarena?».",
+    "#6h1l"
    ],
    [
     "🥊",
     "Lastozko gizona",
-    "Besteak dioena desitxuratzea, errazago eraisteko moduko bertsio bat gezurtatzeko."
+    "Besteak dioena desitxuratzea, errazago eraisteko moduko bertsio bat gezurtatzeko.",
+    "#36eh"
    ],
    [
     "🚪",
     "Dilema faltsua",
-    "Bi aukera baino ez aurkeztea gehiago daudenean: «Edo nirekin zaude edo nire aurka»."
+    "Bi aukera baino ez aurkeztea gehiago daudenean: «Edo nirekin zaude edo nire aurka».",
+    "#389c"
    ],
    [
     "👥",
     "Ad populum",
-    "«Denek egiten dute, beraz, ona da». Askok egiteak ez du egia bihurtzen."
+    "«Denek egiten dute, beraz, ona da». Askok egiteak ez du egia bihurtzen.",
+    "#jbgs"
    ],
    [
     "🎓",
     "Autoritateari deia",
-    "«Ospetsu batek dio, egia izango da». Gaian aditua ez den norbait aipatzea."
+    "«Ospetsu batek dio, egia izango da». Gaian aditua ez den norbait aipatzea.",
+    "#a7va"
    ],
    [
     "🔗",
     "Kausa faltsua (post hoc)",
-    "Zerbait ondoren gertatu bada, haren kausaz izan dela sinestea: «Galtzerdi hauekin gainditu nuen»."
+    "Zerbait ondoren gertatu bada, haren kausaz izan dela sinestea: «Galtzerdi hauekin gainditu nuen».",
+    "#mca2"
    ],
    [
     "😱",
     "Beldurrari deia",
-    "Konbentzitzea, inolako frogarik ematen ez den ondorio izugarriekin beldurtuz."
+    "Konbentzitzea, inolako frogarik ematen ez den ondorio izugarriekin beldurtuz.",
+    "#1mpq"
    ],
    [
     "😢",
     "Errukiari deia",
-    "Arrazoiak eman beharrean, pena ematea."
+    "Arrazoiak eman beharrean, pena ematea.",
+    "#blia"
    ],
    [
     "🎲",
     "Orokortze presakakoa",
-    "Kasu gutxi batzuetatik arau orokor bat ateratzea: «Bi aldiz joan nintzen eta beti dago beteta»."
+    "Kasu gutxi batzuetatik arau orokor bat ateratzea: «Bi aldiz joan nintzen eta beti dago beteta».",
+    "#2src"
    ],
    [
     "⏳",
     "Tradizioari deia",
-    "«Beti egin da horrela», horrek berak justifikatuko balu bezala."
+    "«Beti egin da horrela», horrek berak justifikatuko balu bezala.",
+    "#lx2a"
    ]
   ]
  },
@@ -166,37 +187,44 @@ const DECKS = {
    [
     "🧲",
     "Berrespen-alborapena",
-    "Dagoeneko pentsatzen dudana berresten duena soilik bilatzea eta sinestea, gainerakoa alde batera utzita."
+    "Dagoeneko pentsatzen dudana berresten duena soilik bilatzea eta sinestea, gainerakoa alde batera utzita.",
+    "#fu5j"
    ],
    [
     "⚓",
     "Ainguraketa",
-    "Epaitzean jasotako lehen datuari itsatsita geratzea (lehen prezioa, lehen zifra)."
+    "Epaitzean jasotako lehen datuari itsatsita geratzea (lehen prezioa, lehen zifra).",
+    "#5wfd"
    ],
    [
     "📺",
     "Eskuragarritasuna",
-    "Zerbait probableagoa dela sinestea erraz gogoratzen dudalako soilik (albistegietan asko ateratzen delako)."
+    "Zerbait probableagoa dela sinestea erraz gogoratzen dudalako soilik (albistegietan asko ateratzen delako).",
+    "#r1hi"
    ],
    [
     "🐑",
     "Arrastatzea (bandwagon efektua)",
-    "Taldeak bezala pentsatzea edo iritzia ematea, kanpoan ez geratzeko."
+    "Taldeak bezala pentsatzea edo iritzia ematea, kanpoan ez geratzeko.",
+    "#9h2d"
    ],
    [
     "✨",
     "Halo-efektua",
-    "Norbait gustuko badut edo erakargarria iruditzen bazait, haren ideia guztiak ontzat ematen ditut."
+    "Norbait gustuko badut edo erakargarria iruditzen bazait, haren ideia guztiak ontzat ematen ditut.",
+    "#xyi7"
    ],
    [
     "⏰",
     "FOMO",
-    "Zerbait galtzeko beldurra; bulkadaz erabakitzera bultzatzen du, atzean ez geratzeko."
+    "Zerbait galtzeko beldurra; bulkadaz erabakitzera bultzatzen du, atzean ez geratzeko.",
+    "#uwpi"
    ],
    [
     "🔀",
     "Alborapena ≠ falazia",
-    "Falazia argudioko akats bat da; alborapena, berriz, nola pentsatzen dugun okertzen duen buru-bidezidor bat."
+    "Falazia argudioko akats bat da; alborapena, berriz, nola pentsatzen dugun okertzen duen buru-bidezidor bat.",
+    "#e9xh"
    ]
   ]
  },
@@ -207,42 +235,50 @@ const DECKS = {
    [
     "🌟",
     "Testigantza / influencer-a",
-    "Ospetsu batek produktua gomendatzen du, hartaz fida zaitezen."
+    "Ospetsu batek produktua gomendatzen du, hartaz fida zaitezen.",
+    "#n67i"
    ],
    [
     "👥",
     "Denek dute (bandwagon)",
-    "«Batu zaitez dagoeneko erabiltzen duten milioika lagunei»."
+    "«Batu zaitez dagoeneko erabiltzen duten milioika lagunei».",
+    "#at1u"
    ],
    [
     "⏳",
     "Urritasuna eta presa",
-    "«Gaur bakarrik», «azken aleak»: pentsatu gabe erabakitzera behartzen dute."
+    "«Gaur bakarrik», «azken aleak»: pentsatu gabe erabakitzera behartzen dute.",
+    "#6ywk"
    ],
    [
     "🌈",
     "Publizitate aspirazionala",
-    "Ez du produktua saltzen, agintzen duen bizitza zoriontsu eta miretsia baizik."
+    "Ez du produktua saltzen, agintzen duen bizitza zoriontsu eta miretsia baizik.",
+    "#hrn2"
    ],
    [
     "😂",
     "Umorea eta emozioa",
-    "Barre eginarazten dizu edo hunkiarazten zaitu, sentsazio hori markarekin lot dezazun."
+    "Barre eginarazten dizu edo hunkiarazten zaitu, sentsazio hori markarekin lot dezazun.",
+    "#2ztl"
    ],
    [
     "🎯",
     "Clickbait-a",
-    "Ematen duena baino gehiago agintzen duen titular puztua, klik egin dezazun."
+    "Ematen duena baino gehiago agintzen duen titular puztua, klik egin dezazun.",
+    "#otun"
    ],
    [
     "✅",
     "Iturriak alderatzea",
-    "Sinetsi edo partekatu aurretik: nork dio?, zer frogarekin?, besteek berresten al dute?"
+    "Sinetsi edo partekatu aurretik: nork dio?, zer frogarekin?, besteek berresten al dute?",
+    "#kc7q"
    ],
    [
     "🧠",
     "Alfabetatze mediatikoa",
-    "Hedabideak modu kritikoan irakurtzen jakitea: informazioa, iritzia eta publizitatea bereiztea."
+    "Hedabideak modu kritikoan irakurtzen jakitea: informazioa, iritzia eta publizitatea bereiztea.",
+    "#3ttw"
    ]
   ]
  },
@@ -253,42 +289,50 @@ const DECKS = {
    [
     "👣",
     "Aztarna ekologikoa",
-    "Kontsumitzen duguna ekoizteko eta gure hondakinak xurgatzeko behar diren lur eta itsaso emankorrak. Hektarea globaletan neurtzen da."
+    "Kontsumitzen duguna ekoizteko eta gure hondakinak xurgatzeko behar diren lur eta itsaso emankorrak. Hektarea globaletan neurtzen da.",
+    "#7ze0"
    ],
    [
     "🌱",
     "Biogaitasuna",
-    "Naturak urtebetean birsor dezakeena: basoak, arrantza, uztak, lurzorua."
+    "Naturak urtebetean birsor dezakeena: basoak, arrantza, uztak, lurzorua.",
+    "#rpb7"
    ],
    [
     "🌍",
     "Zenbat planeta?",
-    "Gizateriak 1,7 planeta inguru izango balitu bezala kontsumitzen du. Espainian bezala biziz gero, bi planeta baino gehiago beharko lirateke."
+    "Gizateriak 1,7 planeta inguru izango balitu bezala kontsumitzen du. Espainian bezala biziz gero, bi planeta baino gehiago beharko lirateke.",
+    "#tb3a"
    ],
    [
     "📅",
     "Gaintasun Eguna",
-    "Planetak urte osoan birsortzen duena dagoeneko gastatu dugun data. Azken urteetan, uztailaren amaieran edo abuztuaren hasieran."
+    "Planetak urte osoan birsortzen duena dagoeneko gastatu dugun data. Azken urteetan, uztailaren amaieran edo abuztuaren hasieran.",
+    "#zpui"
    ],
    [
     "🏭",
     "Karbono-aztarna",
-    "Energiarekin, garraioarekin eta erosten dugunarekin isurtzen dugun CO₂-a. Herrialde aberatsen aztarnaren zatirik handiena da."
+    "Energiarekin, garraioarekin eta erosten dugunarekin isurtzen dugun CO₂-a. Herrialde aberatsen aztarnaren zatirik handiena da.",
+    "#ay8l"
    ],
    [
     "⚖️",
     "Ingurumen-justizia",
-    "Gehien kontsumitzen duena ez da ondorioak gehien jasaten dituena: lehorteek eta uholdeek pobreak kaltetzen dituzte gehien."
+    "Gehien kontsumitzen duena ez da ondorioak gehien jasaten dituena: lehorteek eta uholdeek pobreak kaltetzen dituzte gehien.",
+    "#4y04"
    ],
    [
     "♻️",
     "Murriztu, berrerabili, birziklatu",
-    "Ordena horretan: onena hondakina ez sortzea da; birziklatzea azken baliabidea da."
+    "Ordena horretan: onena hondakina ez sortzea da; birziklatzea azken baliabidea da.",
+    "#3b5f"
    ],
    [
     "🎭",
     "Greenwashing",
-    "Berdea ez den zerbait «berde» margotzen duen publizitatea. Galdetu: zer aldatzen da benetan enpresak egiten duenean?"
+    "Berdea ez den zerbait «berde» margotzen duen publizitatea. Galdetu: zer aldatzen da benetan enpresak egiten duenean?",
+    "#krit"
    ]
   ]
  },
@@ -299,62 +343,74 @@ const DECKS = {
    [
     "🔍",
     "Estereotipoa ala datua?",
-    "Datu bat egiazta daiteke eta gertaerei buruz ari da («%30ek…»). Estereotipo batek talde oso bat zaku berean sartzen du («X guztiak… dira»)."
+    "Datu bat egiazta daiteke eta gertaerei buruz ari da («%30ek…»). Estereotipo batek talde oso bat zaku berean sartzen du («X guztiak… dira»).",
+    "#2vq9"
    ],
    [
     "🌍",
     "Arrazakeria",
-    "Norbait epaitzea edo okerrago tratatzea bere azal-koloreagatik edo jatorri etnikoagatik, horrek nolakoa den esango balu bezala."
+    "Norbait epaitzea edo okerrago tratatzea bere azal-koloreagatik edo jatorri etnikoagatik, horrek nolakoa den esango balu bezala.",
+    "#yvx9"
    ],
    [
     "🧳",
     "Xenofobia",
-    "Beste herrialde batzuetatik datozen pertsonen aurkako arbuioa: mehatxu edo zama gisa ikusten dira, ezagutu gabe."
+    "Beste herrialde batzuetatik datozen pertsonen aurkako arbuioa: mehatxu edo zama gisa ikusten dira, ezagutu gabe.",
+    "#kve6"
    ],
    [
     "🪙",
     "Aporofobia",
-    "Pertsona pobreen aurkako arbuioa (Adela Cortina filosofoaren hitza). Turista aberatsari ongietorria ematen zaio; pobreari, ez."
+    "Pertsona pobreen aurkako arbuioa (Adela Cortina filosofoaren hitza). Turista aberatsari ongietorria ematen zaio; pobreari, ez.",
+    "#bg97"
    ],
    [
     "♀️",
     "Matxismoa eta sexismoa",
-    "Genero batek gehiago balio duela edo gauza batzuetarako bai eta beste batzuetarako ez duela balio uste izatea («hori neskena da», «mutilek ez dute negarrik egiten»)."
+    "Genero batek gehiago balio duela edo gauza batzuetarako bai eta beste batzuetarako ez duela balio uste izatea («hori neskena da», «mutilek ez dute negarrik egiten»).",
+    "#94oz"
    ],
    [
     "🏳️‍🌈",
     "LGTBIfobia",
-    "Pertsonen aurkako arbuioa edo iseka, beren sexu-orientazioagatik edo genero-identitateagatik."
+    "Pertsonen aurkako arbuioa edo iseka, beren sexu-orientazioagatik edo genero-identitateagatik.",
+    "#ki5y"
    ],
    [
     "👵",
     "Adinakeria",
-    "Adinagatiko aurreiritziak: «adinekoek ez dute ezer ulertzen», «gazteek ez dakite ezer»."
+    "Adinagatiko aurreiritziak: «adinekoek ez dute ezer ulertzen», «gazteek ez dakite ezer».",
+    "#nsmx"
    ],
    [
     "♿",
     "Gaitasunkeria",
-    "Desgaitasuna duten pertsonak dena egiteko gutxiago balira bezala tratatzea, edo errukia emateko objektu gisa soilik."
+    "Desgaitasuna duten pertsonak dena egiteko gutxiago balira bezala tratatzea, edo errukia emateko objektu gisa soilik.",
+    "#3i2a"
    ],
    [
     "🕊️",
     "Aurreiritzi erlijiosoa",
-    "Norbaiti buruzko ideia negatiboak, bere erlijioagatik edo bat ere ez izateagatik."
+    "Norbaiti buruzko ideia negatiboak, bere erlijioagatik edo bat ere ez izateagatik.",
+    "#tjvy"
    ],
    [
     "👀",
     "Itxuragatik",
-    "Gorputzagatik, pisuagatik, arropagatik edo aurpegiagatik epaitzea. Pisuagatiko isekak jazarpen-modu ohikoenetako bat dira."
+    "Gorputzagatik, pisuagatik, arropagatik edo aurpegiagatik epaitzea. Pisuagatiko isekak jazarpen-modu ohikoenetako bat dira.",
+    "#8mwm"
    ],
    [
     "🧠",
     "Osasun mentalaren estigma",
-    "Osasun mentaleko arazoren bat duena arriskutsua edo alferra dela, edo «asmatu egiten duela» uste izatea. Estigmaren ondorioz, jendeak ez du laguntzarik eskatzen."
+    "Osasun mentaleko arazoren bat duena arriskutsua edo alferra dela, edo «asmatu egiten duela» uste izatea. Estigmaren ondorioz, jendeak ez du laguntzarik eskatzen.",
+    "#udgr"
    ],
    [
     "🙋",
     "Zer egin dezaket?",
-    "Datuak eskatzea orokortu aurretik, pertsona ezagutzea etiketa baino lehen eta iraintzen duen txantxari barrerik ez egitea."
+    "Datuak eskatzea orokortu aurretik, pertsona ezagutzea etiketa baino lehen eta iraintzen duen txantxari barrerik ez egitea.",
+    "#h1wk"
    ]
   ]
  },
@@ -365,62 +421,74 @@ const DECKS = {
    [
     "📅",
     "52 bilduma urtean",
-    "Lehen urtean 4 bilduma inguru zeuden; gaur, kate batzuek mikrobilduma bat ateratzen dute astero."
+    "Lehen urtean 4 bilduma inguru zeuden; gaur, kate batzuek mikrobilduma bat ateratzen dute astero.",
+    "#to45"
    ],
    [
     "👕",
     "120.000 milioi",
-    "Dokumentalaren arabera, urtero 120.000 milioi jantzi baino gehiago ekoizten dira munduan."
+    "Dokumentalaren arabera, urtero 120.000 milioi jantzi baino gehiago ekoizten dira munduan.",
+    "#opnn"
    ],
    [
     "🏷️",
     "Estreinatu gabe",
-    "Greenpeaceren ikerketa baten arabera, erosten den arroparen %40 inguru ez da inoiz erabiltzen."
+    "Greenpeaceren ikerketa baten arabera, erosten den arroparen %40 inguru ez da inoiz erabiltzen.",
+    "#e2kd"
    ],
    [
     "🎉",
     "Festarako topa",
-    "Festarako jantzi bat, batez beste, behin edo bitan erabiltzen da bota aurretik."
+    "Festarako jantzi bat, batez beste, behin edo bitan erabiltzen da bota aurretik.",
+    "#zauk"
    ],
    [
     "🛢️",
     "Petroliozko arropa",
-    "Ehun berrien %70 inguru petroliotik ateratzen diren zuntz sintetikoak dira."
+    "Ehun berrien %70 inguru petroliotik ateratzen diren zuntz sintetikoak dira.",
+    "#mucy"
    ],
    [
     "♻️",
     "Birziklapenaren mitoa",
-    "Arropa zaharra birziklatuz arropa berria egitea ia ez da existitzen: poliester «birziklatua» plastikozko botiletatik ateratzen da batez ere."
+    "Arropa zaharra birziklatuz arropa berria egitea ia ez da existitzen: poliester «birziklatua» plastikozko botiletatik ateratzen da batez ere.",
+    "#mpqq"
    ],
    [
     "🔥",
     "Helmuga: Bulgaria",
-    "Botatako arropa asko Ekialdeko Europako herrialde pobreetan amaitzen da; han, familia batzuek sutegietan erretzen dute, ezin dutelako egurra ordaindu."
+    "Botatako arropa asko Ekialdeko Europako herrialde pobreetan amaitzen da; han, familia batzuek sutegietan erretzen dute, ezin dutelako egurra ordaindu.",
+    "#o34j"
    ],
    [
     "☠️",
     "Ke toxikoa",
-    "Plastikoa duten ehunak erretzeak gas kutsatzaileak eta dioxinak askatzen ditu, eta minbizia eragin dezakete."
+    "Plastikoa duten ehunak erretzeak gas kutsatzaileak eta dioxinak askatzen ditu, eta minbizia eragin dezakete.",
+    "#w8ie"
    ],
    [
     "📱",
     "Influencerrak",
-    "Sare sozialek etengabe bultzatzen dituzte joerak eta zuzenean eramaten zaituzte online dendara."
+    "Sare sozialek etengabe bultzatzen dituzte joerak eta zuzenean eramaten zaituzte online dendara.",
+    "#lmqf"
    ],
    [
     "🙂",
     "Egun bateko zoriona",
-    "Arropa estreinatzearen pozak oso gutxi irauten du: horregatik erosten dugu berriro."
+    "Arropa estreinatzearen pozak oso gutxi irauten du: horregatik erosten dugu berriro.",
+    "#h1mc"
    ],
    [
     "🔄",
     "Alternatibak",
-    "Bigarren eskukoak, trukeak, maileguak eta arropa konpontzeak haren bizitza luzatzen dute."
+    "Bigarren eskukoak, trukeak, maileguak eta arropa konpontzeak haren bizitza luzatzen dute.",
+    "#j2w5"
    ],
    [
     "🌱",
     "Jantzirik jasangarriena",
-    "Fabrikatu behar ez dena. Dokumentalaren ondorioa: moda azkarra ez da inoiz jasangarria izango."
+    "Fabrikatu behar ez dena. Dokumentalaren ondorioa: moda azkarra ez da inoiz jasangarria izango.",
+    "#kvaz"
    ]
   ]
  }
